@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="titulo-conversa">
+  <title id="titulo-conversa">Duas pessoas conversam em poltronas ao redor de uma mesa com café, sob balões de diálogo.</title>
+  <defs>
+    <style>
+      .traco{stroke:#25221F;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .fino{stroke:#25221F;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    </style>
+    <g id="xicara-conversa" class="traco">
+      <path d="M-27-12h48v25c0 14-10 23-24 23S-27 27-27 13z" fill="#FFFDF9"/>
+      <path d="M21-5h10c18 0 18 26 0 26H20" fill="none"/>
+      <path d="M-34 40h66" fill="none"/>
+    </g>
+  </defs>
+  <rect width="1200" height="800" fill="#F8F5EF"/>
+  <path d="M0 0h360c-19 64-76 94-137 82C149 67 108 104 87 150 65 199 28 211 0 205z" fill="#F1C96A"/>
+  <path d="M1200 0v221c-50 13-91-10-105-52-19-59-67-62-112-43-56 24-111-8-127-55-8-25-3-49 10-71z" fill="#EEE8DE"/>
+  <path d="M79 690c111-65 252-35 359-25 130 13 238-38 359-24 123 14 234 9 325 75l-22 84H91z" fill="#EEE8DE"/>
+  <g fill="none" stroke="#285C4C" stroke-width="4" stroke-linecap="round">
+    <path d="M88 301c-24 13-39 36-42 64M66 282l-4 25M1106 301c25 13 40 36 43 64M1127 281l5 25"/>
+  </g>
+  <g class="traco">
+    <path d="M382 91h341c25 0 45 20 45 45v103c0 25-20 45-45 45H548l-58 47 12-47h-120c-25 0-45-20-45-45V136c0-25 20-45 45-45z" fill="#FFFDF9"/>
+    <path d="M757 224h132c22 0 40 18 40 40v68c0 22-18 40-40 40h-35l10 34-43-34h-64c-22 0-40-18-40-40v-68c0-22 18-40 40-40z" fill="#DE5B40"/>
+  </g>
+  <g fill="#285C4C">
+    <circle cx="455" cy="187" r="10"/>
+    <circle cx="510" cy="187" r="10"/>
+    <circle cx="565" cy="187" r="10"/>
+  </g>
+  <path d="M615 185h88M615 213h57" class="fino"/>
+  <g fill="none" stroke="#FFFDF9" stroke-width="5" stroke-linecap="round">
+    <path d="M762 276h106M762 306h75M762 336h91"/>
+  </g>
+  <!-- poltrona esquerda -->
+  <g class="traco">
+    <path d="M141 456c0-48 39-87 87-87h122c48 0 87 39 87 87v176H141z" fill="#285C4C"/>
+    <path d="M118 512c0-23 19-42 42-42s42 19 42 42v118h-84zM376 512c0-23 19-42 42-42s42 19 42 42v118h-84z" fill="#397462"/>
+    <path d="M164 621h250v55c0 18-15 33-33 33H197c-18 0-33-15-33-33z" fill="#285C4C"/>
+    <path d="M179 709v25M399 709v25" fill="none"/>
+  </g>
+  <!-- pessoa à esquerda -->
+  <g class="traco">
+    <path d="M233 367c-30 0-52 27-52 61v25h134v-28c0-32-22-58-52-58z" fill="#8C5A3C"/>
+    <path d="M225 382v30h45v-30" fill="#8C5A3C"/>
+    <path d="M202 414c22-17 68-18 91 2 19 17 24 59 19 105l-128 1c-4-47-1-89 18-108z" fill="#F1C96A"/>
+    <path d="M201 431c-17 15-23 42-24 73l42 4 20-52M291 433c17 14 27 38 34 67l-36 15-25-50" fill="#F1C96A"/>
+    <path d="M178 504c1 17 13 28 30 28h73c11 0 20-7 25-17l18-39" fill="none"/>
+    <path d="M190 519c20 30 40 57 60 82h-77c-20-28-24-66-11-99zM291 520c-8 31-14 58-18 81h77c8-35 1-69-22-96z" fill="#25221F"/>
+    <path d="M172 599h78l-4 28h-88c-13 0-17-16-6-23zM273 599h77l23 22c10 10 1 24-12 21l-88-18z" fill="#FFFDF9"/>
+  </g>
+  <path d="M206 367c1-34 20-55 50-55 30 0 53 20 55 52-18-2-30-12-37-27-14 20-37 30-68 30z" fill="#25221F"/>
+  <path d="M222 378h7M273 378h7" class="fino"/>
+  <path d="M240 395c8 6 16 6 24 0" class="fino"/>
+  <!-- poltrona direita -->
+  <g class="traco">
+    <path d="M763 456c0-48 39-87 87-87h122c48 0 87 39 87 87v176H763z" fill="#DE5B40"/>
+    <path d="M740 512c0-23 19-42 42-42s42 19 42 42v118h-84zM998 512c0-23 19-42 42-42s42 19 42 42v118h-84z" fill="#EB765E"/>
+    <path d="M786 621h250v55c0 18-15 33-33 33H819c-18 0-33-15-33-33z" fill="#DE5B40"/>
+    <path d="M801 709v25M1021 709v25" fill="none"/>
+  </g>
+  <!-- pessoa à direita -->
+  <g class="traco">
+    <path d="M879 366c0-34 24-58 56-58s56 24 56 58v45H879z" fill="#D9A47F"/>
+    <path d="M913 390v28h46v-28" fill="#D9A47F"/>
+    <path d="M900 417c26-15 63-14 86 3 23 18 31 56 27 103H869c-3-47 7-88 31-106z" fill="#FFFDF9"/>
+    <path d="M896 435c-16 16-25 40-31 69l38 13 24-55M985 435c17 16 24 42 25 73l-42 4-20-52" fill="#FFFDF9"/>
+    <path d="M865 504c4 16 16 25 33 25h83c13 0 24-8 29-21" fill="none"/>
+    <path d="M873 521c-11 33-8 57 8 80h78l-35-80zM1008 520c20 28 24 55 16 81h-78l19-80z" fill="#285C4C"/>
+    <path d="M881 599h78l-4 28h-88c-13 0-17-16-6-23zM946 599h78l23 22c10 10 1 24-12 21l-89-18z" fill="#FFFDF9"/>
+  </g>
+  <path d="M877 368c-6-39 15-68 55-68 37 0 61 24 61 61 0 17-6 30-16 39l-4-51c-26 13-55 14-86 4l-3 49c-7-8-9-20-7-34z" fill="#25221F"/>
+  <path d="M903 378h7M954 378h7" class="fino"/>
+  <path d="M919 396c8 6 17 6 25 0" class="fino"/>
+  <!-- mesa e café -->
+  <g class="traco">
+    <path d="M534 565h132l20 140H514z" fill="#F1C96A"/>
+    <ellipse cx="600" cy="554" rx="133" ry="43" fill="#FFFDF9"/>
+    <path d="M600 597v122M553 727h94" fill="none"/>
+  </g>
+  <use href="#xicara-conversa" transform="translate(543 525) scale(.72)"/>
+  <use href="#xicara-conversa" transform="translate(656 525) scale(.72)"/>
+  <g fill="none" stroke="#285C4C" stroke-width="3" stroke-linecap="round">
+    <path d="M537 493c-9-10 8-15 0-25M657 493c-9-10 8-15 0-25"/>
+  </g>
+  <g fill="#DE5B40">
+    <circle cx="105" cy="237" r="8"/><circle cx="1090" cy="250" r="8"/>
+  </g>
+</svg>

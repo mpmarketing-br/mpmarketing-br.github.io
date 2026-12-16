@@ -1,0 +1,36 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import LegalPreview from '../components/LegalPreview.astro';
+import { legalInfo, legalPreview } from '../data/legal';
+
+interface Props {
+  title: string;
+  description: string;
+  breadcrumb: string;
+  heading: string;
+}
+const { title, description, breadcrumb, heading } = Astro.props;
+const updated = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${legalInfo.version}T12:00:00`));
+---
+<BaseLayout title={title} description={description} noindex={legalPreview}>
+  <Header />
+  <main id="conteudo" class="legal-document">
+    <section class="page-hero">
+      <div class="narrow">
+        <nav class="breadcrumbs" aria-label="Navegação estrutural"><a href="/">Início</a><span>{breadcrumb}</span></nav>
+        <span class="eyebrow">Última atualização: {updated}</span>
+        <h1 class="legal-title">{heading}</h1>
+      </div>
+    </section>
+    <section class="section">
+      <article class="narrow article-body">
+        <LegalPreview />
+        <slot name="intro" />
+        <slot />
+      </article>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

@@ -1,0 +1,17 @@
+---
+import type { Article } from '../data/content';
+import { lifestylePhotos } from '../data/photos';
+interface Props { article: Article; }
+const { article } = Astro.props;
+const cover = article.slug === 'como-puxar-conversa' ? lifestylePhotos.conversa.file : `/images/artigos/${article.slug}.svg`;
+---
+<a class="card card-pad card-link article-card" href={`/artigos/${article.slug}/`}>
+  <img class="article-card-image" src={cover} alt="" width="1200" height="800" loading="lazy" decoding="async" />
+  <div class="card-top">
+    <div class="article-meta"><span>{article.category}</span><span>{article.readTime}</span></div>
+    <span aria-hidden="true">↗</span>
+  </div>
+  <h3>{article.title}</h3>
+  <p>{article.description}</p>
+  <span class="arrow-link">Ler o guia</span>
+</a>

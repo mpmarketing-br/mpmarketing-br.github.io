@@ -1,0 +1,17 @@
+---
+import type { CityGuide } from '../data/content';
+import { cityPhotos } from '../data/photos';
+interface Props { city: CityGuide; }
+const { city } = Astro.props;
+const photo = cityPhotos[city.slug];
+---
+<a class="card card-pad card-link city-card" href={`/cidades/${city.slug}/`}>
+  <img class="city-card-image" src={photo.file} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" />
+  <div class="card-top">
+    <span class="idea-neighborhood">{city.state}</span>
+    <span class="kicker">{city.ideas.length} sugestões</span>
+  </div>
+  <h3>{city.name}</h3>
+  <p>{city.description}</p>
+  <span class="arrow-link">Explorar {city.shortName}</span>
+</a>

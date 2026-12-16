@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="titulo-bh">
+  <title id="titulo-bh">Encontro à beira da Lagoa da Pampulha diante de curvas modernistas</title>
+  <defs>
+    <clipPath id="quadro-bh"><rect x="16" y="16" width="1168" height="868" rx="46"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="#FFFDF9"/>
+  <g clip-path="url(#quadro-bh)">
+    <rect x="16" y="16" width="1168" height="868" fill="#F8F5EF"/>
+    <circle cx="961" cy="157" r="72" fill="#F1C96A"/>
+    <path d="M61 233C61 208 84 192 108 199C126 168 172 174 182 205C211 199 232 216 232 239H61Z" fill="#FFFDF9" stroke="#285C4C" stroke-width="4"/>
+
+    <!-- Horizonte e vegetação -->
+    <path d="M16 494V411C125 385 205 395 291 425C379 455 457 444 549 400C650 351 735 366 816 410C907 461 1022 426 1184 379V557H16Z" fill="#285C4C" opacity="0.2"/>
+    <path d="M16 526V470C102 439 177 445 252 475C335 508 411 498 494 458C572 420 655 426 730 466C829 518 945 481 1032 449C1090 427 1139 434 1184 449V586H16Z" fill="#285C4C"/>
+    <path d="M55 460C98 445 134 448 167 459M866 473C914 471 951 461 986 448" fill="none" stroke="#F8F5EF" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Conjunto modernista da Pampulha -->
+    <path d="M116 584V532C116 414 179 333 264 333C349 333 412 414 412 532V584Z" fill="#FFFDF9" stroke="#25221F" stroke-width="6"/>
+    <path d="M151 584V532C151 440 198 373 264 373C330 373 377 440 377 532V584Z" fill="#EEE8DE" stroke="#285C4C" stroke-width="5"/>
+    <path d="M337 584V511C337 411 393 343 470 343C547 343 603 411 603 511V584Z" fill="#FFFDF9" stroke="#25221F" stroke-width="6"/>
+    <path d="M371 584V514C371 438 411 382 470 382C529 382 569 438 569 514V584Z" fill="#F1C96A" opacity="0.58" stroke="#285C4C" stroke-width="5"/>
+    <path d="M533 584V498C533 411 582 351 650 351C718 351 767 411 767 498V584Z" fill="#FFFDF9" stroke="#25221F" stroke-width="6"/>
+    <path d="M565 584V502C565 438 599 389 650 389C701 389 735 438 735 502V584Z" fill="#EEE8DE" stroke="#285C4C" stroke-width="5"/>
+    <path d="M695 584V491C695 424 733 376 790 376C847 376 885 424 885 491V584Z" fill="#FFFDF9" stroke="#25221F" stroke-width="6"/>
+    <path d="M724 584V495C724 450 750 413 790 413C830 413 856 450 856 495V584Z" fill="#DE5B40" opacity="0.78"/>
+
+    <!-- Painel de azulejos autoral -->
+    <path d="M116 529H337V610H116Z" fill="#DE5B40" stroke="#25221F" stroke-width="5"/>
+    <g fill="none" stroke="#F8F5EF" stroke-width="5" stroke-linecap="round">
+      <path d="M132 552C158 532 179 573 205 552C231 531 252 573 278 552C296 538 311 543 324 554"/>
+      <path d="M132 583C158 563 179 604 205 583C231 562 252 604 278 583C296 569 311 574 324 585"/>
+    </g>
+    <path d="M101 610H903" stroke="#25221F" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Árvores -->
+    <path d="M97 621V464M1087 601V422" stroke="#25221F" stroke-width="11" stroke-linecap="round"/>
+    <path d="M28 470C28 425 58 397 96 408C115 370 171 384 175 426C205 444 190 489 151 491C129 518 79 509 70 481C50 487 28 483 28 470Z" fill="#285C4C"/>
+    <path d="M1001 438C1004 397 1033 372 1070 383C1094 343 1148 361 1150 405C1175 412 1184 429 1184 450V487C1153 499 1123 483 1113 463C1071 486 1012 474 1001 438Z" fill="#285C4C"/>
+    <path d="M69 448C92 430 120 430 142 447M1044 425C1067 408 1098 410 1121 429" fill="none" stroke="#F8F5EF" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Lagoa -->
+    <path d="M16 597C190 571 336 611 492 624C677 640 835 585 1000 590C1070 592 1132 604 1184 621V884H16Z" fill="#EEE8DE"/>
+    <path d="M16 670C184 620 334 659 478 687C657 722 798 674 933 650C1024 634 1107 646 1184 675V884H16Z" fill="#285C4C" opacity="0.32"/>
+    <path d="M16 749C167 711 290 727 426 761C589 801 737 784 884 743C1005 709 1094 721 1184 749V884H16Z" fill="#285C4C" opacity="0.45"/>
+    <g fill="none" stroke="#FFFDF9" stroke-width="6" stroke-linecap="round">
+      <path d="M55 667C126 649 190 652 251 667M491 700C565 717 635 717 709 702M867 667C943 646 1011 647 1074 661"/>
+      <path d="M130 770C203 757 265 762 329 779M722 799C799 790 862 773 924 758M984 827H1110"/>
+    </g>
+    <path d="M42 834C125 805 206 810 278 842M921 864C1009 832 1092 834 1161 852" fill="none" stroke="#25221F" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Calçada do encontro -->
+    <path d="M613 612C751 580 924 585 1052 631L1112 713C943 674 804 688 673 725Z" fill="#F8F5EF" stroke="#25221F" stroke-width="5"/>
+    <path d="M701 650C811 624 931 628 1028 653" fill="none" stroke="#DE5B40" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Duas pessoas caminhando e conversando -->
+    <g stroke="#25221F" stroke-width="4" stroke-linejoin="round">
+      <circle cx="787" cy="514" r="44" fill="#8C5138"/>
+      <path d="M746 510C740 477 763 458 791 465C816 459 839 484 829 510C809 502 792 490 782 475C773 492 761 504 746 510Z" fill="#25221F"/>
+      <path d="M733 624C736 566 753 548 787 548C822 548 841 571 843 624L829 679H746Z" fill="#F1C96A"/>
+      <path d="M751 672L742 757H780L792 689L811 757H850L826 672Z" fill="#285C4C"/>
+      <circle cx="920" cy="514" r="44" fill="#D8A077"/>
+      <path d="M880 505C875 475 897 458 924 465C953 464 972 490 960 515C942 495 920 487 894 489C892 497 887 502 880 505Z" fill="#25221F"/>
+      <path d="M865 624C868 566 886 548 920 548C955 548 973 571 975 624L961 679H878Z" fill="#DE5B40"/>
+      <path d="M883 672L877 757H915L925 689L948 757H987L958 672Z" fill="#285C4C"/>
+    </g>
+    <path d="M830 581C849 592 861 595 879 589" fill="none" stroke="#8C5138" stroke-width="17" stroke-linecap="round"/>
+    <path d="M879 589C866 581 855 575 843 566" fill="none" stroke="#D8A077" stroke-width="17" stroke-linecap="round"/>
+    <circle cx="808" cy="515" r="4" fill="#25221F"/>
+    <circle cx="899" cy="515" r="4" fill="#25221F"/>
+    <path d="M804 533C812 539 819 536 823 530M884 530C889 536 896 539 904 533" fill="none" stroke="#25221F" stroke-width="3" stroke-linecap="round"/>
+    <path d="M737 759H784M944 759H991" stroke="#25221F" stroke-width="12" stroke-linecap="round"/>
+    <path d="M830 432C830 418 847 413 855 426C863 413 880 418 880 432C880 446 855 459 855 459C855 459 830 446 830 432Z" fill="#DE5B40"/>
+
+    <!-- Vegetação em primeiro plano -->
+    <path d="M68 884C60 834 72 798 101 774C119 814 112 852 68 884ZM101 884C116 838 143 814 181 809C177 851 149 876 101 884ZM1104 884C1087 841 1093 806 1118 777C1142 812 1137 851 1104 884Z" fill="#285C4C"/>
+  </g>
+  <rect x="16" y="16" width="1168" height="868" rx="46" fill="none" stroke="#25221F" stroke-width="5"/>
+</svg>

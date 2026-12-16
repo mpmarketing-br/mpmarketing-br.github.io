@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import CityCard from '../components/CityCard.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import { cities, articles } from '../data/content';
+import { lifestylePhotos } from '../data/photos';
+---
+<BaseLayout>
+  <Header />
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Para encontros fora do roteiro</span>
+          <h1>Menos ansiedade.<br /><em>Mais presença.</em></h1>
+          <p class="lead">O lugar certo, uma boa pergunta e a liberdade de ser você. Tudo o que ajuda um primeiro encontro a começar bem — sem fórmulas mágicas.</p>
+          <div class="cluster">
+            <a class="btn btn-coral" href="/cidades/">Encontrar um lugar <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="/quiz/">Descobrir meu estilo</a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-icons" aria-hidden="true"><span>☕</span><span>✦</span><span>♡</span></div>
+            <span>Ideias para todos os estilos, bolsos e jeitos de amar.</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img class="hero-illustration hero-photo" src={lifestylePhotos.hero.file} alt={lifestylePhotos.hero.alt} width={lifestylePhotos.hero.width} height={lifestylePhotos.hero.height} fetchpriority="high" decoding="async" />
+          <div class="postcard postcard-small" aria-hidden="true">
+            <p>“E se a gente só aproveitar o momento?”</p>
+            <span>Sem joguinhos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="O que você encontra por aqui">
+      <div class="container ticker-inner">
+        <span>Lugares com a sua cara</span><span>Conversa sem script</span><span>Segurança em primeiro lugar</span><span>Preços sem surpresa</span>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="cidades-title">
+      <div class="container">
+        <div class="section-head">
+          <div><span class="eyebrow">Escolha o seu canto</span><h2 id="cidades-title">Um encontro com<br />cara de cidade.</h2></div>
+          <p>Do café sem pressa ao passeio que rende assunto: roteiros para quatro capitais, com faixa de preço e dicas para aproveitar.</p>
+        </div>
+        <div class="grid grid-4">
+          {cities.map((city) => <CityCard city={city} />)}
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section">
+      <div class="container quiz-promo">
+        <div>
+          <span class="eyebrow">Um quiz, cinco perguntas</span>
+          <h2>Qual encontro<br />tem mais a ver<br />com <em>você?</em></h2>
+          <p class="lead">Cultural, ao ar livre, cheio de sabores ou sem nenhuma pressa? Descubra seu estilo e receba ideias para tirar o convite do papel.</p>
+          <a class="btn btn-light" href="/quiz/">Fazer o quiz <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="quiz-image-frame">
+          <img src="/images/quiz-encontro.svg" alt="Ilustração com quatro estilos de encontro: café, cultura, sabores e natureza" width="1000" height="800" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="dicas-title">
+      <div class="container">
+        <div class="stack-between" style="margin-bottom: 2.5rem">
+          <div><span class="eyebrow">Antes, durante e depois</span><h2 id="dicas-title" style="margin-bottom: 0">Conversa boa.<br />Expectativa no lugar.</h2></div>
+          <a class="arrow-link text-link" href="/artigos/">Ver todas as dicas</a>
+        </div>
+        <div class="grid grid-3">
+          {articles.slice(0, 3).map((article) => <ArticleCard article={article} />)}
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-band" aria-labelledby="roteiro-title">
+      <div class="container guide-grid">
+        <div class="guide-book" aria-hidden="true">
+          <span class="small">Gratuito · 1 página</span>
+          <span class="guide-book-title">Roteiro do primeiro encontro</span>
+          <span class="guide-book-icon">✓</span>
+        </div>
+        <div>
+          <span class="eyebrow">Para levar com você</span>
+          <h2 id="roteiro-title">Um checklist para trocar o “e agora?” por tranquilidade.</h2>
+          <p class="lead">Antes de sair, na hora do encontro e depois: o essencial para você se organizar sem transformar o momento em uma entrevista.</p>
+          <ul class="check-list">
+            <li>Como combinar lugar, horário e deslocamento</li>
+            <li>Perguntas que abrem espaço para uma conversa natural</li>
+            <li>Cuidados de segurança e sinais para prestar atenção</li>
+          </ul>
+          <a class="btn" href="/roteiro-gratuito/">Quero meu roteiro <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="newsletter-title">
+      <div class="narrow center">
+        <span class="eyebrow">Uma vez por semana</span>
+        <h2 id="newsletter-title">Uma boa ideia na sua caixa de entrada.</h2>
+        <p class="lead center">Uma sugestão de encontro e uma dica de conversa para você guardar — ou usar no próximo fim de semana.</p>
+        <NewsletterForm source="home-newsletter" />
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="titulo-seguranca">
+  <title id="titulo-seguranca">Celular mostra localização confirmada e um escudo, com duas pessoas em um café público ao fundo.</title>
+  <defs>
+    <style>
+      .traco{stroke:#25221F;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .fino{stroke:#25221F;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="800" fill="#F8F5EF"/>
+  <path d="M0 0h1200v117c-97 40-173 20-250-12-90-38-170-30-262 10-112 49-215 32-302-15C278 42 158 62 0 142z" fill="#EEE8DE"/>
+  <circle cx="1054" cy="137" r="91" fill="#F1C96A"/>
+  <path d="M38 711c170-56 306-17 439 2 145 21 257-33 393-23 112 8 213 26 296 66l-29 44H48z" fill="#EEE8DE"/>
+  <!-- escudo de proteção discreto -->
+  <path d="M371 92c76 44 151 45 227 0v229c0 160-80 252-227 319-147-67-227-159-227-319V92c76 44 151 44 227 0z" fill="#DDE7DE" stroke="#285C4C" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M371 128c60 32 119 34 179 4v184c0 130-60 207-179 265-119-58-179-135-179-265V132c60 30 119 28 179-4z" fill="none" stroke="#285C4C" stroke-width="3" stroke-linejoin="round" opacity=".45"/>
+  <!-- café público -->
+  <g class="traco">
+    <path d="M659 277h455v391H659z" fill="#FFFDF9"/>
+    <path d="M624 255h523l-31-88H655z" fill="#F1C96A"/>
+    <path d="M655 167h461M689 167l-20 88M772 167l-7 88M855 167l7 88M938 167l20 88M1021 167l31 88" fill="none"/>
+    <path d="M624 255h523v37c0 22-18 40-40 40s-40-18-40-40c0 22-18 40-40 40s-40-18-40-40c0 22-18 40-40 40s-40-18-40-40c0 22-18 40-40 40s-40-18-40-40c0 22-18 40-40 40s-40-18-40-40c0 22-18 40-40 40s-40-18-40-40z" fill="#DE5B40"/>
+    <path d="M708 370h353v215H708z" fill="#DDE7DE"/>
+    <path d="M884 370v215M708 477h353" fill="none"/>
+    <path d="M692 668h389" fill="none"/>
+  </g>
+  <!-- pessoas no café -->
+  <g class="traco">
+    <circle cx="780" cy="420" r="38" fill="#9A674B"/>
+    <path d="M742 416c-3-35 15-53 42-53 26 0 43 18 40 48-20-2-35-11-43-25-9 15-22 25-39 30z" fill="#25221F"/>
+    <path d="M733 551v-52c0-33 20-53 50-53s50 20 50 53v52z" fill="#F1C96A"/>
+    <circle cx="982" cy="420" r="38" fill="#E2B18D"/>
+    <path d="M946 410c-2-30 15-47 39-47 29 0 44 20 38 51l-9 24-5-48c-19 12-40 15-63 9z" fill="#25221F"/>
+    <path d="M932 551v-52c0-33 20-53 50-53s50 20 50 53v52z" fill="#285C4C"/>
+    <ellipse cx="882" cy="551" rx="128" ry="26" fill="#FFFDF9"/>
+    <path d="M882 576v69M837 645h90" fill="none"/>
+    <path d="M752 494l64 48M1009 494l-61 48" fill="none"/>
+  </g>
+  <g class="traco">
+    <path d="M858 513h42v23c0 12-9 20-21 20s-21-8-21-20z" fill="#DE5B40"/>
+    <path d="M900 519h9c14 0 14 21 0 21h-9" fill="none"/>
+  </g>
+  <!-- celular em primeiro plano -->
+  <g class="traco">
+    <rect x="174" y="139" width="386" height="582" rx="52" fill="#25221F"/>
+    <rect x="191" y="156" width="352" height="548" rx="38" fill="#FFFDF9"/>
+    <path d="M322 178h90" fill="none"/>
+    <rect x="218" y="215" width="298" height="307" rx="25" fill="#EEE8DE"/>
+  </g>
+  <!-- mapa -->
+  <g fill="none" stroke="#FFFDF9" stroke-width="24" stroke-linecap="round">
+    <path d="M207 286c75 14 109 3 139-35 20-25 48-32 81-22 35 11 64 8 98-9"/>
+    <path d="M248 523c18-77 56-105 114-89 70 20 108-8 128-82 10-37 25-59 46-70"/>
+    <path d="M211 389c72-26 121-15 151 32 26 40 73 52 149 29"/>
+  </g>
+  <g fill="none" stroke="#D2C7B8" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 13">
+    <path d="M207 286c75 14 109 3 139-35 20-25 48-32 81-22 35 11 64 8 98-9"/>
+    <path d="M248 523c18-77 56-105 114-89 70 20 108-8 128-82 10-37 25-59 46-70"/>
+  </g>
+  <g class="traco">
+    <path d="M367 250c-50 0-90 39-90 88 0 68 90 137 90 137s90-69 90-137c0-49-40-88-90-88z" fill="#DE5B40"/>
+    <circle cx="367" cy="337" r="43" fill="#FFFDF9"/>
+    <path d="M345 337l15 16 31-35" fill="none" stroke="#285C4C" stroke-width="7"/>
+  </g>
+  <!-- confirmação -->
+  <g class="traco">
+    <rect x="220" y="550" width="294" height="100" rx="28" fill="#285C4C"/>
+    <circle cx="272" cy="600" r="25" fill="#FFFDF9" stroke="#FFFDF9"/>
+    <path d="M260 600l9 10 18-22" fill="none" stroke="#285C4C" stroke-width="5"/>
+    <path d="M319 583h149M319 613h105" fill="none" stroke="#FFFDF9" stroke-width="5"/>
+  </g>
+  <g fill="#285C4C">
+    <path d="M1133 412c-27-5-43-24-45-53 27 5 43 24 45 53zM1133 412c4-30 22-49 51-57-4 30-22 49-51 57z"/>
+  </g>
+  <path d="M1134 411v105" class="fino"/>
+</svg>

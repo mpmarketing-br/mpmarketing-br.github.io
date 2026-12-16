@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+<BaseLayout title="Página não encontrada | Guia do Primeiro Encontro" noindex>
+  <Header />
+  <main id="conteudo" class="error-page"><div class="narrow"><div class="error-code">404</div><h1 style="font-size: 2.5rem; margin-top: 2rem">Esse encontro não estava marcado.</h1><p class="lead center">O endereço pode ter mudado. Ainda dá tempo de encontrar uma boa ideia.</p><div class="cluster" style="justify-content: center"><a class="btn btn-coral" href="/">Voltar ao início</a><a class="btn btn-outline" href="/cidades/">Explorar cidades</a></div></div></main>
+  <Footer />
+</BaseLayout>

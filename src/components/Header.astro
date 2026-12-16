@@ -1,0 +1,41 @@
+---
+import Logo from './Logo.astro';
+const path = Astro.url.pathname;
+const isActive = (prefix: string) => path === prefix || (prefix !== '/' && path.startsWith(prefix));
+---
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="Guia do Primeiro Encontro — início">
+      <Logo />
+      <span class="brand-name">guia do primeiro encontro</span>
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Abrir menu" data-menu-button>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+    </button>
+    <nav aria-label="Navegação principal">
+      <ul class="nav-links" id="main-menu" data-menu>
+        <li><a href="/cidades/" aria-current={isActive('/cidades') ? 'page' : undefined}>Por cidade</a></li>
+        <li><a href="/artigos/" aria-current={isActive('/artigos') ? 'page' : undefined}>Dicas</a></li>
+        <li><a href="/quiz/" aria-current={isActive('/quiz') ? 'page' : undefined}>Quiz</a></li>
+        <li><a href="/sobre/" aria-current={isActive('/sobre') ? 'page' : undefined}>Sobre</a></li>
+        <li><a class="nav-cta" href="/roteiro-gratuito/">Baixar o roteiro</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<script>
+  const menuButton = document.querySelector<HTMLButtonElement>('[data-menu-button]');
+  const menu = document.querySelector<HTMLElement>('[data-menu]');
+  menuButton?.addEventListener('click', () => {
+    const open = menuButton.getAttribute('aria-expanded') === 'true';
+    menuButton.setAttribute('aria-expanded', String(!open));
+    menuButton.setAttribute('aria-label', open ? 'Abrir menu' : 'Fechar menu');
+    menu?.classList.toggle('is-open', !open);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menuButton?.getAttribute('aria-expanded') === 'true') {
+      menuButton.click();
+      menuButton.focus();
+    }
+  });
+</script>

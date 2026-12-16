@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="titulo-rio">
+  <title id="titulo-rio">Encontro nos jardins do Parque Lage entre arcos, palmeiras e morros</title>
+  <defs>
+    <clipPath id="quadro-rio"><rect x="16" y="16" width="1168" height="868" rx="46"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="#FFFDF9"/>
+  <g clip-path="url(#quadro-rio)">
+    <rect x="16" y="16" width="1168" height="868" fill="#F8F5EF"/>
+    <circle cx="219" cy="161" r="70" fill="#F1C96A"/>
+
+    <!-- Morros do Rio -->
+    <path d="M16 422V311C88 291 133 245 183 194C238 138 300 106 355 129C407 150 428 229 481 260C535 292 563 245 608 183C667 101 744 75 805 127C857 172 874 251 931 277C1000 309 1061 236 1120 252C1148 260 1169 276 1184 293V486H16Z" fill="#285C4C" opacity="0.22"/>
+    <path d="M16 456V381C91 359 142 302 205 286C278 267 313 342 378 350C450 359 474 278 536 261C603 242 646 313 695 329C752 348 795 297 850 282C928 261 964 345 1028 349C1094 353 1134 313 1184 325V507H16Z" fill="#285C4C"/>
+    <path d="M58 373C115 344 153 305 202 302M741 325C786 299 815 282 852 290M947 332C981 339 1005 356 1026 379" fill="none" stroke="#F8F5EF" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+    <path d="M476 194C477 172 496 160 516 166C531 142 568 146 577 171C599 168 615 181 615 199H476Z" fill="#FFFDF9"/>
+
+    <!-- Casarão do Parque Lage -->
+    <path d="M260 413L322 362H878L940 413Z" fill="#DE5B40" stroke="#25221F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M291 409H909V666H291Z" fill="#FFFDF9" stroke="#25221F" stroke-width="5"/>
+    <path d="M453 409V351L600 284L747 351V409Z" fill="#F8F5EF" stroke="#25221F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M478 350L600 301L722 350Z" fill="#DE5B40"/>
+    <path d="M565 342H635V407H565Z" fill="#F1C96A" stroke="#25221F" stroke-width="4"/>
+    <path d="M580 406V371C580 348 620 348 620 371V406Z" fill="#285C4C"/>
+    <path d="M273 411H927V437H273Z" fill="#F1C96A" stroke="#25221F" stroke-width="4"/>
+    <path d="M274 521H926V545H274Z" fill="#EEE8DE" stroke="#25221F" stroke-width="4"/>
+
+    <!-- Arcadas superiores -->
+    <g fill="#285C4C" stroke="#25221F" stroke-width="4">
+      <path d="M326 515V474C326 439 382 439 382 474V515Z"/>
+      <path d="M415 515V474C415 439 471 439 471 474V515Z"/>
+      <path d="M504 515V474C504 439 560 439 560 474V515Z"/>
+      <path d="M640 515V474C640 439 696 439 696 474V515Z"/>
+      <path d="M729 515V474C729 439 785 439 785 474V515Z"/>
+      <path d="M818 515V474C818 439 874 439 874 474V515Z"/>
+    </g>
+    <g fill="#285C4C" stroke="#25221F" stroke-width="4">
+      <path d="M320 666V597C320 550 390 550 390 597V666Z"/>
+      <path d="M423 666V597C423 550 493 550 493 597V666Z"/>
+      <path d="M537 666V582C537 527 663 527 663 582V666Z"/>
+      <path d="M707 666V597C707 550 777 550 777 597V666Z"/>
+      <path d="M810 666V597C810 550 880 550 880 597V666Z"/>
+    </g>
+    <g fill="#F8F5EF" opacity="0.45">
+      <path d="M340 505V477C340 460 368 460 368 477V505Z"/>
+      <path d="M435 505V477C435 460 463 460 463 477V505Z"/>
+      <path d="M660 505V477C660 460 688 460 688 477V505Z"/>
+      <path d="M749 505V477C749 460 777 460 777 477V505Z"/>
+      <path d="M838 505V477C838 460 866 460 866 477V505Z"/>
+    </g>
+    <path d="M600 547V666M291 650H909" stroke="#F1C96A" stroke-width="5"/>
+
+    <!-- Palmeiras -->
+    <path d="M166 690C184 568 181 457 159 351M1034 690C1016 568 1019 457 1041 351" fill="none" stroke="#25221F" stroke-width="12" stroke-linecap="round"/>
+    <g fill="#285C4C" stroke="#25221F" stroke-width="3" stroke-linejoin="round">
+      <path d="M160 359C100 353 69 325 57 282C111 282 148 307 160 359Z"/>
+      <path d="M160 359C123 311 120 270 139 231C177 263 187 308 160 359Z"/>
+      <path d="M160 359C191 307 228 287 273 292C254 338 216 361 160 359Z"/>
+      <path d="M160 359C110 379 73 375 43 349C82 322 126 327 160 359Z"/>
+      <path d="M1040 359C1100 353 1131 325 1143 282C1089 282 1052 307 1040 359Z"/>
+      <path d="M1040 359C1077 311 1080 270 1061 231C1023 263 1013 308 1040 359Z"/>
+      <path d="M1040 359C1009 307 972 287 927 292C946 338 984 361 1040 359Z"/>
+      <path d="M1040 359C1090 379 1127 375 1157 349C1118 322 1074 327 1040 359Z"/>
+    </g>
+
+    <!-- Jardim e espelho d'água -->
+    <path d="M16 667H1184V884H16Z" fill="#EEE8DE"/>
+    <path d="M16 692C174 645 276 663 355 701L306 884H16ZM1184 692C1026 645 924 663 845 701L894 884H1184Z" fill="#285C4C"/>
+    <path d="M305 700C424 674 776 674 895 700L849 822C711 849 489 849 351 822Z" fill="#F8F5EF" stroke="#25221F" stroke-width="5"/>
+    <path d="M347 720C466 699 734 699 853 720L823 796C695 817 505 817 377 796Z" fill="#285C4C" opacity="0.28"/>
+    <path d="M404 745C510 730 690 730 796 745M431 779C533 768 667 768 769 779" fill="none" stroke="#FFFDF9" stroke-width="5" stroke-linecap="round"/>
+    <g fill="#F1C96A">
+      <circle cx="98" cy="735" r="12"/><circle cx="145" cy="705" r="10"/><circle cx="221" cy="750" r="13"/>
+      <circle cx="1102" cy="735" r="12"/><circle cx="1055" cy="705" r="10"/><circle cx="979" cy="750" r="13"/>
+    </g>
+    <g fill="#DE5B40">
+      <circle cx="72" cy="785" r="11"/><circle cx="184" cy="800" r="12"/><circle cx="1128" cy="785" r="11"/><circle cx="1016" cy="800" r="12"/>
+    </g>
+
+    <!-- Banco e duas pessoas -->
+    <path d="M415 712H785M439 716V771M761 716V771" stroke="#25221F" stroke-width="12" stroke-linecap="round"/>
+    <g stroke="#25221F" stroke-width="4" stroke-linejoin="round">
+      <circle cx="516" cy="610" r="43" fill="#D8A077"/>
+      <path d="M475 607C473 574 493 556 520 561C549 554 568 579 557 606C534 603 514 590 505 575C498 591 488 601 475 607Z" fill="#25221F"/>
+      <path d="M463 707C465 661 482 644 516 644C550 644 568 665 570 707L558 742H477Z" fill="#DE5B40"/>
+      <path d="M482 734L501 803H537L530 742L561 796H596L558 724Z" fill="#285C4C"/>
+      <circle cx="684" cy="610" r="43" fill="#8C5138"/>
+      <path d="M645 601C637 569 663 551 688 560C716 559 735 585 723 610C705 593 684 586 658 588C657 595 652 600 645 601Z" fill="#25221F"/>
+      <path d="M630 707C632 661 650 644 684 644C718 644 735 665 737 707L723 742H642Z" fill="#F1C96A"/>
+      <path d="M647 734L639 796H674L684 742L706 803H742L718 734Z" fill="#285C4C"/>
+    </g>
+    <path d="M558 674C577 687 593 689 611 680M642 674C627 685 619 687 605 682" fill="none" stroke="#D8A077" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="535" cy="612" r="4" fill="#25221F"/>
+    <circle cx="665" cy="612" r="4" fill="#25221F"/>
+    <path d="M532 628C539 634 546 632 550 626M650 626C655 632 662 634 668 628" fill="none" stroke="#25221F" stroke-width="3" stroke-linecap="round"/>
+    <path d="M497 805H540M703 805H746" stroke="#25221F" stroke-width="11" stroke-linecap="round"/>
+    <path d="M578 529C578 515 595 510 603 523C611 510 628 515 628 529C628 543 603 556 603 556C603 556 578 543 578 529Z" fill="#DE5B40"/>
+  </g>
+  <rect x="16" y="16" width="1168" height="868" rx="46" fill="none" stroke="#25221F" stroke-width="5"/>
+</svg>

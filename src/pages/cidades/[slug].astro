@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import IdeaCard from '../../components/IdeaCard.astro';
+import NewsletterForm from '../../components/NewsletterForm.astro';
+import { cities } from '../../data/content';
+import { cityPhotos } from '../../data/photos';
+
+export function getStaticPaths() {
+  return cities.map((city) => ({ params: { slug: city.slug }, props: { city } }));
+}
+const { city } = Astro.props;
+const photo = cityPhotos[city.slug];
+const kinds = ['Todos', 'Restaurante', 'Bar', 'Passeio'] as const;
+---
+<BaseLayout title={`${city.title} | Guia do Primeiro Encontro`} description={city.description}>
+  <Header />
+  <main id="conteudo">
+    <section class="page-hero city-banner" data-initial={city.shortName.slice(0, 1)}>
+      <div class="container city-hero-grid">
+        <div>
+          <nav class="breadcrumbs" aria-label="Navegação estrutural"><a href="/">Início</a><span><a href="/cidades/">Cidades</a></span><span>{city.shortName}</span></nav>
+          <span class="eyebrow">{city.eyebrow}</span>
+          <h1>{city.title}</h1>
+          <p class="lead">{city.intro}</p>
+          <div class="cluster" style="margin-top: 1.5rem"><span class="tag">6 sugestões</span><span class="tag">A partir de valores econômicos</span><span class="tag">Encontro sem pressa</span></div>
+        </div>
+        <img class="city-hero-image" src={photo.file} alt={photo.alt} width={photo.width} height={photo.height} fetchpriority="high" decoding="async" />
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="stack-between" style="margin-bottom: 2rem">
+          <div><h2 style="font-size: 2.5rem; margin-bottom: .35rem">Escolha o clima</h2><p class="muted" style="margin: 0">Bom ponto de partida: <strong>{city.meetingPoint}</strong></p></div>
+          <span class="small muted" aria-live="polite" data-result-count>{city.ideas.length} lugares</span>
+        </div>
+        <div class="filter-bar" aria-label="Filtrar sugestões">
+          {kinds.map((kind) => <button class="filter-button" type="button" data-filter={kind} aria-pressed={kind === 'Todos' ? 'true' : 'false'}>{kind === 'Todos' ? 'Todos' : kind === 'Restaurante' ? 'Restaurantes' : kind === 'Bar' ? 'Bares' : 'Passeios'}</button>)}
+          <label class="sr-only" for="price-filter">Faixa de preço</label>
+          <select id="price-filter" data-price-filter style="width: auto; min-height: 2.7rem; border-radius: 999px">
+            <option value="Todos">Todas as faixas</option><option value="Econômico">Econômico</option><option value="Moderado">Moderado</option><option value="Especial">Especial</option>
+          </select>
+        </div>
+        <div class="grid grid-3" data-ideas-grid>{city.ideas.map((idea) => <IdeaCard idea={idea} />)}</div>
+        <p class="notice" data-empty hidden>Nenhuma sugestão combina com esses filtros. Tente outra faixa de preço ou veja todas as categorias.</p>
+        <p class="notice" style="margin-top: 2rem">{city.note}</p>
+      </div>
+    </section>
+
+    <section class="section-sm" style="background: var(--surface); border-top: 1px solid var(--line)">
+      <div class="narrow center"><span class="eyebrow">Antes de marcar</span><h2 style="font-size: 2.7rem">Segurança também faz parte do roteiro.</h2><p class="muted">Prefira um lugar público, avise alguém de confiança e mantenha seu deslocamento sob controle.</p><a class="arrow-link text-link" href="/artigos/seguranca-no-primeiro-encontro/">Ler o guia de segurança</a></div>
+    </section>
+
+    <section class="section-sm"><div class="narrow center"><h2 style="font-size: 2.7rem">Uma ideia nova por semana.</h2><NewsletterForm source={`cidade-${city.slug}`} /></div></section>
+  </main>
+  <Footer />
+</BaseLayout>
+<script>
+  const filterButtons = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+  const priceFilter = document.querySelector<HTMLSelectElement>('[data-price-filter]');
+  const ideas = document.querySelectorAll<HTMLElement>('[data-kind]');
+  const resultCount = document.querySelector<HTMLElement>('[data-result-count]');
+  const empty = document.querySelector<HTMLElement>('[data-empty]');
+  let activeKind = 'Todos';
+
+  function applyFilters() {
+    const activePrice = priceFilter?.value ?? 'Todos';
+    let visible = 0;
+    ideas.forEach((idea) => {
+      const matchesKind = activeKind === 'Todos' || idea.dataset.kind === activeKind;
+      const matchesPrice = activePrice === 'Todos' || idea.dataset.price === activePrice;
+      idea.hidden = !(matchesKind && matchesPrice);
+      if (!idea.hidden) visible += 1;
+    });
+    if (resultCount) resultCount.textContent = `${visible} ${visible === 1 ? 'lugar' : 'lugares'}`;
+    if (empty) empty.hidden = visible !== 0;
+  }
+  filterButtons.forEach((button) => button.addEventListener('click', () => {
+    activeKind = button.dataset.filter ?? 'Todos';
+    filterButtons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+    applyFilters();
+  }));
+  priceFilter?.addEventListener('change', applyFilters);
+</script>

@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import CityCard from '../../components/CityCard.astro';
+import { cities } from '../../data/content';
+---
+<BaseLayout
+  title="Ideias de primeiro encontro por cidade | Guia do Primeiro Encontro"
+  description="Restaurantes, bares e passeios para um primeiro encontro em São Paulo, Rio de Janeiro, Belo Horizonte e Curitiba, com faixa de preço."
+>
+  <Header />
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Navegação estrutural"><a href="/">Início</a><span>Cidades</span></nav>
+        <span class="eyebrow">24 ideias para sair do “tanto faz”</span>
+        <h1>Sua cidade.<br />Um lugar para ficar à vontade.</h1>
+        <p class="lead">Escolha uma capital e encontre restaurantes, bares e passeios com estimativa de gasto, duração e uma dica para deixar o momento mais gostoso.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2">{cities.map((city) => <CityCard city={city} />)}</div>
+        <p class="notice" style="margin-top: 2rem">As sugestões são editoriais e não representam parcerias. Confirme endereço, funcionamento, acessibilidade e preços diretamente com cada local antes de sair.</p>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

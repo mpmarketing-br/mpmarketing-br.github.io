@@ -1,0 +1,38 @@
+---
+import Logo from './Logo.astro';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="/" aria-label="Guia do Primeiro Encontro — início">
+        <Logo />
+        <span class="brand-name">guia do primeiro encontro</span>
+      </a>
+      <p class="footer-intro">Menos roteiro pronto, mais presença. Ideias e conversas para você chegar como é — e voltar para casa em segurança.</p>
+    </div>
+    <div>
+      <h2 class="footer-title">Explore</h2>
+      <ul class="footer-links">
+        <li><a href="/cidades/">Encontros por cidade</a></li>
+        <li><a href="/artigos/">Dicas para o encontro</a></li>
+        <li><a href="/quiz/">Descubra seu estilo</a></li>
+        <li><a href="/roteiro-gratuito/">Roteiro gratuito</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer-title">O guia</h2>
+      <ul class="footer-links">
+        <li><a href="/sobre/">Sobre o projeto</a></li>
+        <li><a href="/termos/">Termos e Condições de Uso</a></li>
+        <li><a href="/privacidade/">Política de Privacidade</a></li>
+        <li><a href="/creditos/">Créditos das fotos</a></li>
+        <li><a href="mailto:oi@guiadoprimeiroencontro.com">Fale com a gente</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {year} Guia do Primeiro Encontro</span>
+    <span>Feito para encontros reais, não para joguinhos.</span>
+  </div>
+</footer>

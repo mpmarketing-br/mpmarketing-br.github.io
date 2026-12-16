@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="titulo-curitiba">
+  <title id="titulo-curitiba">Encontro nos jardins geométricos diante da estufa do Jardim Botânico de Curitiba</title>
+  <defs>
+    <clipPath id="quadro-curitiba"><rect x="16" y="16" width="1168" height="868" rx="46"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="#FFFDF9"/>
+  <g clip-path="url(#quadro-curitiba)">
+    <rect x="16" y="16" width="1168" height="868" fill="#F8F5EF"/>
+    <circle cx="207" cy="157" r="70" fill="#F1C96A"/>
+    <path d="M858 180C858 156 879 142 902 148C918 119 960 124 970 153C996 148 1017 164 1017 186H858Z" fill="#FFFDF9" stroke="#285C4C" stroke-width="4"/>
+
+    <!-- Bosque ao fundo -->
+    <path d="M16 471V367C54 340 93 345 119 372C126 327 184 308 216 343C247 306 309 325 313 372C350 345 395 358 409 396C451 358 504 368 523 410C565 370 625 369 656 411C688 365 750 359 783 402C815 361 868 363 895 402C928 361 983 366 1004 407C1040 369 1090 374 1111 413C1136 393 1161 391 1184 400V527H16Z" fill="#285C4C" opacity="0.25"/>
+    <path d="M16 510V444C74 416 129 422 179 455C233 419 299 425 340 468C397 433 458 440 497 477C553 439 630 441 674 479C730 436 799 438 847 475C901 430 976 435 1017 475C1070 439 1128 440 1184 465V566H16Z" fill="#285C4C"/>
+
+    <!-- Estufa do Jardim Botânico -->
+    <path d="M302 562V405H434V336C434 242 503 182 600 182C697 182 766 242 766 336V405H898V562Z" fill="#FFFDF9" stroke="#25221F" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M455 402V337C455 261 512 207 600 207C688 207 745 261 745 337V402Z" fill="#EEE8DE" stroke="#285C4C" stroke-width="5"/>
+    <path d="M484 401V339C484 279 528 235 600 235C672 235 716 279 716 339V401Z" fill="#F8F5EF" stroke="#285C4C" stroke-width="4"/>
+    <path d="M600 184V562M455 337H745M434 405H766M302 444H898M302 519H898" fill="none" stroke="#285C4C" stroke-width="5"/>
+    <path d="M344 405V562M390 405V562M810 405V562M856 405V562M493 403V562M548 403V562M652 403V562M707 403V562" stroke="#285C4C" stroke-width="4"/>
+    <path d="M515 562V472C515 419 685 419 685 472V562Z" fill="#285C4C" stroke="#25221F" stroke-width="5"/>
+    <path d="M542 562V480C542 450 658 450 658 480V562Z" fill="#F1C96A" opacity="0.48"/>
+    <path d="M600 447V562M515 496H685" stroke="#285C4C" stroke-width="5"/>
+    <path d="M282 562H918V590H282Z" fill="#F1C96A" stroke="#25221F" stroke-width="5"/>
+    <path d="M326 472H412M788 472H874" stroke="#DE5B40" stroke-width="7" stroke-linecap="round"/>
+    <path d="M564 285C564 264 586 255 600 272C614 255 636 264 636 285C636 305 600 324 600 324C600 324 564 305 564 285Z" fill="#DE5B40" opacity="0.9"/>
+
+    <!-- Jardim geométrico -->
+    <path d="M16 566H1184V884H16Z" fill="#EEE8DE"/>
+    <path d="M16 591C170 564 291 576 407 613L337 884H16ZM1184 591C1030 564 909 576 793 613L863 884H1184Z" fill="#285C4C"/>
+    <path d="M407 613L515 590H685L793 613L863 884H337Z" fill="#F8F5EF" stroke="#25221F" stroke-width="5"/>
+    <path d="M497 590L449 884M703 590L751 884" fill="none" stroke="#DE5B40" stroke-width="5"/>
+
+    <!-- Canteiros simétricos -->
+    <g stroke="#25221F" stroke-width="4" stroke-linejoin="round">
+      <path d="M87 629L316 612L289 688L54 715Z" fill="#F1C96A"/>
+      <path d="M45 749L278 715L248 818L16 861V781Z" fill="#F8F5EF"/>
+      <path d="M1113 629L884 612L911 688L1146 715Z" fill="#F1C96A"/>
+      <path d="M1155 749L922 715L952 818L1184 861V781Z" fill="#F8F5EF"/>
+    </g>
+    <g fill="none" stroke="#DE5B40" stroke-width="8" stroke-linecap="round">
+      <path d="M98 663L273 647M74 789L235 761M1102 663L927 647M1126 789L965 761"/>
+    </g>
+    <g fill="#DE5B40">
+      <circle cx="120" cy="621" r="10"/><circle cx="181" cy="617" r="10"/><circle cx="242" cy="613" r="10"/>
+      <circle cx="1080" cy="621" r="10"/><circle cx="1019" cy="617" r="10"/><circle cx="958" cy="613" r="10"/>
+      <circle cx="93" cy="744" r="11"/><circle cx="167" cy="731" r="11"/><circle cx="1107" cy="744" r="11"/><circle cx="1033" cy="731" r="11"/>
+    </g>
+    <g fill="#F1C96A">
+      <circle cx="83" cy="823" r="10"/><circle cx="166" cy="804" r="10"/><circle cx="1117" cy="823" r="10"/><circle cx="1034" cy="804" r="10"/>
+    </g>
+
+    <!-- Duas pessoas no caminho central -->
+    <g stroke="#25221F" stroke-width="4" stroke-linejoin="round">
+      <circle cx="526" cy="629" r="42" fill="#D8A077"/>
+      <path d="M486 624C482 593 503 575 530 581C557 576 576 601 566 626C546 617 530 605 520 590C512 606 500 618 486 624Z" fill="#25221F"/>
+      <path d="M475 731C478 677 493 663 526 663C559 663 578 683 580 731L567 774H488Z" fill="#DE5B40"/>
+      <path d="M492 768L483 844H520L530 785L549 844H586L564 768Z" fill="#285C4C"/>
+      <circle cx="674" cy="629" r="42" fill="#8C5138"/>
+      <path d="M636 619C629 589 652 572 678 580C705 579 723 604 712 629C695 610 674 602 649 604C647 612 642 617 636 619Z" fill="#25221F"/>
+      <path d="M620 731C622 677 641 663 674 663C707 663 725 683 725 731L712 774H633Z" fill="#F1C96A"/>
+      <path d="M637 768L630 844H667L678 785L699 844H736L709 768Z" fill="#285C4C"/>
+    </g>
+    <path d="M566 696C584 708 600 710 617 701" fill="none" stroke="#D8A077" stroke-width="16" stroke-linecap="round"/>
+    <path d="M634 696C621 706 611 709 600 706" fill="none" stroke="#8C5138" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="546" cy="630" r="4" fill="#25221F"/>
+    <circle cx="654" cy="630" r="4" fill="#25221F"/>
+    <path d="M542 647C549 653 556 651 560 645M640 645C645 651 652 653 658 647" fill="none" stroke="#25221F" stroke-width="3" stroke-linecap="round"/>
+    <path d="M478 846H523M696 846H740" stroke="#25221F" stroke-width="12" stroke-linecap="round"/>
+    <path d="M577 546C577 532 594 527 602 540C610 527 627 532 627 546C627 560 602 573 602 573C602 573 577 560 577 546Z" fill="#DE5B40"/>
+
+    <!-- Plantas próximas -->
+    <path d="M326 884C306 844 310 809 335 780C358 815 355 852 326 884ZM874 884C894 844 890 809 865 780C842 815 845 852 874 884Z" fill="#285C4C"/>
+  </g>
+  <rect x="16" y="16" width="1168" height="868" rx="46" fill="none" stroke="#25221F" stroke-width="5"/>
+</svg>

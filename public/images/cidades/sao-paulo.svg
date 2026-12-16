@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="titulo-sp">
+  <title id="titulo-sp">Encontro na Avenida Paulista diante do vão livre do MASP</title>
+  <defs>
+    <clipPath id="quadro-sp"><rect x="16" y="16" width="1168" height="868" rx="46"/></clipPath>
+  </defs>
+  <rect width="1200" height="900" fill="#FFFDF9"/>
+  <g clip-path="url(#quadro-sp)">
+    <rect x="16" y="16" width="1168" height="868" fill="#F8F5EF"/>
+    <circle cx="975" cy="150" r="69" fill="#F1C96A"/>
+    <path d="M16 425C180 356 340 376 474 418C629 466 785 424 919 377C1027 339 1110 358 1184 388V622H16Z" fill="#EEE8DE"/>
+
+    <!-- Skyline da Paulista -->
+    <g stroke="#285C4C" stroke-width="4" stroke-linejoin="round">
+      <path d="M57 436V256H162V436Z" fill="#FFFDF9"/>
+      <path d="M82 256V212H137V256" fill="#EEE8DE"/>
+      <path d="M177 436V184H286V436Z" fill="#EEE8DE"/>
+      <path d="M205 184V145H257V184" fill="#FFFDF9"/>
+      <path d="M912 418V221H1012V418Z" fill="#FFFDF9"/>
+      <path d="M1026 418V281H1147V418Z" fill="#EEE8DE"/>
+      <path d="M818 418V298H895V418Z" fill="#F1C96A" opacity="0.55"/>
+    </g>
+    <g fill="#285C4C">
+      <path d="M82 286H98V309H82ZM119 286H135V309H119ZM82 331H98V354H82ZM119 331H135V354H119ZM82 376H98V399H82ZM119 376H135V399H119Z"/>
+      <path d="M204 218H222V243H204ZM243 218H261V243H243ZM204 267H222V292H204ZM243 267H261V292H243ZM204 316H222V341H204ZM243 316H261V341H243ZM204 365H222V390H204ZM243 365H261V390H243Z"/>
+      <path d="M938 251H955V275H938ZM974 251H991V275H974ZM938 298H955V322H938ZM974 298H991V322H974ZM938 345H955V369H938ZM974 345H991V369H974Z"/>
+      <path d="M1052 310H1070V334H1052ZM1095 310H1113V334H1095ZM1052 357H1070V381H1052ZM1095 357H1113V381H1095Z"/>
+    </g>
+    <path d="M232 145V96M223 107H241" stroke="#25221F" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Árvores laterais -->
+    <path d="M79 675V492M1121 679V472" stroke="#25221F" stroke-width="12" stroke-linecap="round"/>
+    <path d="M18 517C18 464 51 433 90 445C114 407 176 428 169 477C202 497 180 548 139 544C116 577 61 568 55 537C35 541 18 533 18 517Z" fill="#285C4C"/>
+    <path d="M1031 487C1037 442 1071 420 1108 437C1132 400 1184 418 1184 463V559C1152 574 1115 557 1111 531C1069 550 1023 527 1031 487Z" fill="#285C4C"/>
+    <path d="M61 500C81 479 109 475 132 490M1070 481C1093 463 1121 465 1144 484" fill="none" stroke="#F8F5EF" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- MASP: vigas, corpo suspenso e vão livre -->
+    <path d="M262 286H956V337H262Z" fill="#DE5B40" stroke="#25221F" stroke-width="5"/>
+    <path d="M283 328H333V703H283ZM885 328H935V703H885Z" fill="#DE5B40" stroke="#25221F" stroke-width="5"/>
+    <path d="M349 356H869V493H349Z" fill="#FFFDF9" stroke="#25221F" stroke-width="5"/>
+    <path d="M369 376H849V471H369Z" fill="#285C4C"/>
+    <g stroke="#F8F5EF" stroke-width="5">
+      <path d="M429 376V471M489 376V471M549 376V471M609 376V471M669 376V471M729 376V471M789 376V471"/>
+      <path d="M369 423H849"/>
+    </g>
+    <path d="M333 356H349V493H333ZM869 356H885V493H869Z" fill="#25221F"/>
+    <path d="M333 511H885" stroke="#25221F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M359 536H859" stroke="#DE5B40" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Praça -->
+    <path d="M16 657C225 612 402 627 600 660C797 693 987 669 1184 619V884H16Z" fill="#EEE8DE"/>
+    <path d="M16 739C251 686 445 719 613 755C794 793 996 767 1184 709" fill="none" stroke="#FFFDF9" stroke-width="26"/>
+    <path d="M65 831C253 789 376 797 495 821M865 827C973 807 1061 779 1142 746" fill="none" stroke="#285C4C" stroke-width="5" stroke-linecap="round"/>
+    <path d="M208 670H373M827 672H992" stroke="#25221F" stroke-width="9" stroke-linecap="round"/>
+    <path d="M229 672V704M352 672V704M848 672V704M971 672V704" stroke="#25221F" stroke-width="7"/>
+
+    <!-- Duas pessoas no encontro -->
+    <g stroke="#25221F" stroke-width="4" stroke-linejoin="round">
+      <path d="M491 625C491 595 513 574 542 574C571 574 593 595 593 625C593 654 572 675 542 675C513 675 491 654 491 625Z" fill="#8C5138"/>
+      <path d="M493 617C482 585 507 557 541 559C571 546 601 575 591 604C568 602 547 590 534 574C525 593 511 607 493 617Z" fill="#25221F"/>
+      <path d="M466 733C467 688 496 666 541 666C586 666 612 692 615 733L606 794H473Z" fill="#DE5B40"/>
+      <path d="M489 786L480 852H520L542 792L559 852H600L591 786Z" fill="#285C4C"/>
+      <path d="M609 625C609 595 631 574 660 574C689 574 711 595 711 625C711 654 690 675 660 675C631 675 609 654 609 625Z" fill="#D8A077"/>
+      <path d="M614 604C614 570 641 552 671 559C702 565 719 593 707 619C692 592 665 581 635 587C632 598 624 604 614 604Z" fill="#25221F"/>
+      <path d="M588 733C591 688 617 666 660 666C705 666 733 690 736 733L727 794H596Z" fill="#F1C96A"/>
+      <path d="M610 787L604 852H644L660 799L679 852H720L710 787Z" fill="#285C4C"/>
+    </g>
+    <path d="M591 704C610 696 621 695 638 704" fill="none" stroke="#8C5138" stroke-width="17" stroke-linecap="round"/>
+    <path d="M615 704C603 710 593 714 579 716" fill="none" stroke="#D8A077" stroke-width="17" stroke-linecap="round"/>
+    <circle cx="570" cy="626" r="4" fill="#25221F"/>
+    <circle cx="632" cy="626" r="4" fill="#25221F"/>
+    <path d="M564 645C571 651 579 650 584 643M618 643C624 650 632 651 639 645" fill="none" stroke="#25221F" stroke-width="3" stroke-linecap="round"/>
+    <path d="M474 852H523M675 852H724" stroke="#25221F" stroke-width="12" stroke-linecap="round"/>
+    <path d="M558 532C558 518 575 513 583 526C591 513 608 518 608 532C608 546 583 559 583 559C583 559 558 546 558 532Z" fill="#DE5B40"/>
+  </g>
+  <rect x="16" y="16" width="1168" height="868" rx="46" fill="none" stroke="#25221F" stroke-width="5"/>
+</svg>

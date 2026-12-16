@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import NewsletterForm from '../../components/NewsletterForm.astro';
+import { articles } from '../../data/content';
+---
+<BaseLayout title="Dicas para o primeiro encontro | Guia do Primeiro Encontro" description="Como puxar conversa, cuidar da segurança, combinar a conta e entender o que vem depois do primeiro encontro.">
+  <Header />
+  <main id="conteudo">
+    <section class="page-hero"><div class="container"><nav class="breadcrumbs" aria-label="Navegação estrutural"><a href="/">Início</a><span>Dicas</span></nav><span class="eyebrow">Menos regra, mais repertório</span><h1>Para quando o coração acelera e a cabeça dá branco.</h1><p class="lead">Guias diretos e sem joguinhos para antes, durante e depois do encontro — inclusive para quando você não quer um segundo.</p></div></section>
+    <section class="section"><div class="container"><div class="grid grid-3">{articles.map((article) => <ArticleCard article={article} />)}</div></div></section>
+    <section class="section-sm" style="background: var(--coral-soft)"><div class="narrow center"><span class="eyebrow">Conversa boa começa antes</span><h2 style="font-size: 2.7rem">Receba uma ideia e uma pergunta por semana.</h2><NewsletterForm source="artigos-newsletter" /></div></section>
+  </main>
+  <Footer />
+</BaseLayout>

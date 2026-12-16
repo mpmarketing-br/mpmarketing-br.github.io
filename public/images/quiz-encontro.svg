@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800" role="img" aria-labelledby="titulo-quiz">
+  <title id="titulo-quiz">Pessoa contempla quatro cartões com café, cultura, sabores e natureza, ligados por caminhos a um coração.</title>
+  <defs>
+    <style>
+      .traco{stroke:#25221F;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .fino{stroke:#25221F;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    </style>
+  </defs>
+  <rect width="1000" height="800" fill="#F8F5EF"/>
+  <path d="M0 0h1000v62c-85 28-166 22-249-4-101-31-185-22-275 13-107 42-207 38-303 4C116 56 60 63 0 82z" fill="#EEE8DE"/>
+  <circle cx="500" cy="330" r="156" fill="#EEE8DE"/>
+  <path d="M0 737c122-36 222-21 316 5 100 28 255 21 359-4 112-27 213-19 325 23v39H0z" fill="#EEE8DE"/>
+  <!-- caminhos que convergem -->
+  <g fill="none" stroke-width="16" stroke-linecap="round">
+    <path d="M251 206c83 3 123 38 164 91" stroke="#DE5B40"/>
+    <path d="M749 206c-83 3-123 38-164 91" stroke="#285C4C"/>
+    <path d="M251 465c78-3 124-29 166-74" stroke="#F1C96A"/>
+    <path d="M749 465c-78-3-124-29-166-74" stroke="#397462"/>
+  </g>
+  <g fill="none" stroke="#25221F" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 16" opacity=".55">
+    <path d="M251 206c83 3 123 38 164 91M749 206c-83 3-123 38-164 91M251 465c78-3 124-29 166-74M749 465c-78-3-124-29-166-74"/>
+  </g>
+  <!-- cartão café -->
+  <g transform="rotate(-5 157 181)">
+    <rect x="62" y="86" width="190" height="190" rx="35" fill="#FFFDF9" class="traco"/>
+    <circle cx="157" cy="181" r="69" fill="#F1C96A"/>
+    <g class="traco">
+      <path d="M111 154h80v38c0 23-18 39-40 39s-40-16-40-39z" fill="#DE5B40"/>
+      <path d="M191 163h13c27 0 27 38 0 38h-13M102 238h100" fill="none"/>
+      <path d="M137 142c-12-13 10-19 0-32M166 142c-12-13 10-19 0-32" fill="none" stroke="#285C4C"/>
+    </g>
+  </g>
+  <!-- cartão cultura -->
+  <g transform="rotate(5 843 181)">
+    <rect x="748" y="86" width="190" height="190" rx="35" fill="#FFFDF9" class="traco"/>
+    <circle cx="843" cy="181" r="69" fill="#DDE7DE"/>
+    <g class="traco">
+      <path d="M785 157l58-39 58 39z" fill="#DE5B40"/>
+      <path d="M791 164h104M797 221h92M785 233h116" fill="none"/>
+      <path d="M803 164v57M831 164v57M859 164v57M887 164v57" fill="none"/>
+      <circle cx="843" cy="143" r="7" fill="#F1C96A"/>
+    </g>
+  </g>
+  <!-- cartão sabores -->
+  <g transform="rotate(4 157 471)">
+    <rect x="62" y="376" width="190" height="190" rx="35" fill="#FFFDF9" class="traco"/>
+    <circle cx="157" cy="471" r="69" fill="#F3D8CF"/>
+    <g class="traco">
+      <path d="M99 495h116M109 495c0-41 22-65 48-65s48 24 48 65z" fill="#DE5B40"/>
+      <path d="M157 430v-13M148 413h18" fill="none"/>
+      <path d="M91 510h132" fill="none"/>
+      <path d="M121 411c-12-13 10-19 0-32M182 411c-12-13 10-19 0-32" fill="none" stroke="#285C4C"/>
+    </g>
+  </g>
+  <!-- cartão natureza -->
+  <g transform="rotate(-4 843 471)">
+    <rect x="748" y="376" width="190" height="190" rx="35" fill="#FFFDF9" class="traco"/>
+    <circle cx="843" cy="471" r="69" fill="#F1C96A"/>
+    <g class="traco">
+      <path d="M788 511l40-66 25 35 21-29 39 60z" fill="#285C4C"/>
+      <path d="M812 511l27-42 16 22 15-17 26 37z" fill="#397462" stroke="none"/>
+      <circle cx="799" cy="430" r="18" fill="#DE5B40"/>
+      <path d="M891 431c-25-3-40-19-43-46 25 3 40 19 43 46z" fill="#285C4C"/>
+    </g>
+  </g>
+  <!-- coração central -->
+  <path d="M500 278c-42-58-128-11-108 55 15 49 108 104 108 104s93-55 108-104c20-66-66-113-108-55z" fill="#DE5B40" class="traco"/>
+  <path d="M500 297c-23-32-70-6-59 30 8 27 59 57 59 57s51-30 59-57c11-36-36-62-59-30z" fill="none" stroke="#FFFDF9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>
+  <g fill="none" stroke="#DE5B40" stroke-width="4" stroke-linecap="round">
+    <path d="M500 204v25M487 217h26M366 308h-26M353 295v26M660 308h-26M647 295v26"/>
+  </g>
+  <!-- pessoa contemplando as escolhas -->
+  <g class="traco">
+    <path d="M438 612c0-42 27-72 64-72s64 30 64 72v36H438z" fill="#9A674B"/>
+    <path d="M478 636v40h49v-40" fill="#9A674B"/>
+    <path d="M421 800v-65c0-48 32-76 81-76s81 28 81 76v65z" fill="#285C4C"/>
+    <path d="M438 703c-26 10-40 43-40 97h62l32-81zM567 704c26 12 38 42 38 96h-62l-30-80z" fill="#397462"/>
+  </g>
+  <path d="M437 610c-7-49 20-82 65-82 43 0 69 31 65 77-17-2-35-12-47-29-17 20-45 32-83 34z" fill="#25221F"/>
+  <g class="fino">
+    <path d="M469 610h7M523 610h7M486 632c8 5 16 5 24 0"/>
+  </g>
+  <!-- mão no queixo e braço cruzado -->
+  <g class="traco">
+    <path d="M574 800c-4-50-22-85-54-105l-27-17 18-38 39 19c44 25 67 76 68 141z" fill="#9A674B"/>
+    <path d="M493 678c-15-4-23-17-18-30l8-19c4-10 17-13 25-6 7 6 7 15 2 23l13-10c10-8 24 3 18 15l-18 34z" fill="#9A674B"/>
+    <path d="M421 747c38 22 77 29 119 19l24 34h-143z" fill="#9A674B"/>
+    <path d="M508 654l15 12M481 675l21 8" fill="none"/>
+  </g>
+  <g fill="#DE5B40">
+    <circle cx="402" cy="545" r="7"/><circle cx="384" cy="520" r="5"/><circle cx="375" cy="497" r="3"/>
+  </g>
+</svg>

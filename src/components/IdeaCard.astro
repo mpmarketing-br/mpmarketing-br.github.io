@@ -1,0 +1,24 @@
+---
+import type { DateIdea } from '../data/content';
+interface Props { idea: DateIdea; }
+const { idea } = Astro.props;
+const icon = idea.kind === 'Restaurante' ? '🍴' : idea.kind === 'Bar' ? '🥂' : '↗';
+---
+<article class="card card-pad idea-card" data-kind={idea.kind} data-price={idea.price} id={idea.id}>
+  <div class="card-top">
+    <span class={`icon-chip ${idea.kind === 'Passeio' ? 'green' : idea.kind === 'Bar' ? 'yellow' : ''}`} aria-hidden="true">{icon}</span>
+    <span class="kicker">{idea.kind}</span>
+  </div>
+  <span class="idea-neighborhood">{idea.neighborhood}</span>
+  <h3>{idea.name}</h3>
+  <ul class="tag-list" aria-label="Características">
+    {idea.tags.map((tag) => <li class="tag">{tag}</li>)}
+  </ul>
+  <p class="idea-description">{idea.description}</p>
+  <div class="idea-tip"><strong>Boa dica:</strong> {idea.tip}</div>
+  <dl class="idea-details">
+    <div class="idea-detail"><dt>Investimento estimado</dt><dd>{idea.priceDetail}</dd></div>
+    <div class="idea-detail"><dt>Duração</dt><dd>{idea.duration}</dd></div>
+    <div class="idea-detail"><dt>Melhor momento</dt><dd>{idea.bestTime}</dd></div>
+  </dl>
+</article>

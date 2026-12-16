@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="titulo-ideias">
+  <title id="titulo-ideias">Mosaico com livro, xícara, bicicleta, cesta de piquenique, ingresso, folha, câmera e sorvete.</title>
+  <defs>
+    <style>
+      .traco{stroke:#25221F;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .fino{stroke:#25221F;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="800" fill="#F8F5EF"/>
+  <!-- manchas orgânicas do mosaico -->
+  <path d="M53 105c28-62 108-79 174-55 52-30 123 2 133 62 12 68-49 100-90 138-44 41-130 47-180 5-52-44-62-99-37-150z" fill="#F1C96A"/>
+  <path d="M432 85c45-48 119-47 169-16 60-32 137-3 151 57 15 64-31 107-82 134-63 33-154 43-208-5-47-42-69-124-30-170z" fill="#EEE8DE"/>
+  <path d="M797 82c54-43 129-31 170 11 63-25 136 12 143 75 8 69-59 106-113 127-64 25-153 20-190-38-34-54-50-141-10-175z" fill="#DDE7DE"/>
+  <path d="M62 373c37-50 111-53 163-24 64-27 135 9 140 71 6 67-54 102-110 126-63 27-145 19-180-37-30-47-42-95-13-136z" fill="#F3D8CF"/>
+  <path d="M442 350c48-37 116-31 158 3 60-24 127 9 135 66 9 64-45 99-100 120-63 25-144 19-181-32-35-48-50-127-12-157z" fill="#F1C96A"/>
+  <path d="M838 347c45-42 112-39 155-5 57-25 124 9 130 65 7 61-45 97-96 119-58 25-137 18-172-32-33-47-53-113-17-147z" fill="#DDE7DE"/>
+  <path d="M243 601c42-43 112-45 162-16 62-29 140-1 158 58 20 66-35 112-93 138H293c-64-29-104-126-50-180z" fill="#EEE8DE"/>
+  <path d="M684 595c42-47 113-50 163-20 59-30 132-2 148 57 18 65-34 111-90 149H733c-65-31-103-132-49-186z" fill="#F3D8CF"/>
+  <!-- livro aberto -->
+  <g class="traco">
+    <path d="M103 127c46-21 88-14 121 18v110c-33-32-75-39-121-18z" fill="#FFFDF9"/>
+    <path d="M224 145c33-32 75-39 121-18v110c-46-21-88-14-121 18z" fill="#FFFDF9"/>
+    <path d="M224 145v110M119 157c32-11 58-6 82 13M119 183c32-11 58-6 82 13M247 170c24-19 50-24 82-13M247 196c24-19 50-24 82-13" fill="none"/>
+    <path d="M94 237c51-17 95-8 130 27 35-35 79-44 130-27" fill="none"/>
+  </g>
+  <!-- xícara -->
+  <g class="traco">
+    <path d="M507 127h148v65c0 42-33 70-74 70s-74-28-74-70z" fill="#DE5B40"/>
+    <path d="M655 142h25c48 0 48 66 0 66h-27" fill="none"/>
+    <path d="M484 273h200" fill="none"/>
+    <path d="M550 103c-20-21 17-31 0-52M600 103c-20-21 17-31 0-52" fill="none" stroke="#285C4C"/>
+    <path d="M532 154h97" fill="none" stroke="#FFFDF9"/>
+  </g>
+  <!-- bicicleta -->
+  <g class="traco" fill="none">
+    <circle cx="854" cy="228" r="62" fill="#FFFDF9"/>
+    <circle cx="1030" cy="228" r="62" fill="#FFFDF9"/>
+    <path d="M854 228l62-103 49 103H854l39-73h105M965 228l65-77M1007 126h48M892 125h48M916 125l-12-25"/>
+    <circle cx="965" cy="228" r="10" fill="#DE5B40"/>
+    <path d="M965 228l28 24M965 228l-28-24"/>
+  </g>
+  <!-- cesta de piquenique -->
+  <g class="traco">
+    <path d="M126 434h192l-20 105H146z" fill="#F1C96A"/>
+    <path d="M160 434c0-68 124-68 124 0" fill="none"/>
+    <path d="M112 423h220v32H112z" fill="#DE5B40"/>
+    <path d="M177 456l-10 83M222 456v83M267 456l10 83M140 480h171M136 510h166" fill="none"/>
+    <path d="M179 397c-9-31 5-50 38-60 9 31-5 50-38 60z" fill="#285C4C"/>
+    <path d="M243 393c11-30 33-40 65-31-11 30-33 40-65 31z" fill="#397462"/>
+  </g>
+  <!-- ingresso -->
+  <g class="traco" transform="rotate(-7 588 446)">
+    <path d="M476 390h224v31c-24 0-24 36 0 36v31H476v-31c24 0 24-36 0-36z" fill="#FFFDF9"/>
+    <path d="M633 390v98" fill="none" stroke-dasharray="5 9"/>
+    <path d="M558 410c-14-18-43-4-36 17 5 16 36 34 36 34s31-18 36-34c7-21-22-35-36-17z" fill="#DE5B40" stroke="none"/>
+    <path d="M655 418h24M655 441h24M655 464h24" fill="none"/>
+  </g>
+  <!-- folha -->
+  <g class="traco">
+    <path d="M966 511c-91-18-132-70-115-156 87-16 146 19 162 98 8 39-7 62-47 58z" fill="#285C4C"/>
+    <path d="M869 371c33 35 65 75 97 140M905 411l-8-52M934 447l55-29M894 492l70 60" fill="none" stroke="#FFFDF9"/>
+  </g>
+  <!-- câmera -->
+  <g class="traco">
+    <path d="M293 637h61l18-31h91l18 31h57c17 0 30 13 30 30v91c0 17-13 30-30 30H293c-17 0-30-13-30-30v-91c0-17 13-30 30-30z" fill="#285C4C"/>
+    <circle cx="416" cy="711" r="57" fill="#FFFDF9"/>
+    <circle cx="416" cy="711" r="34" fill="#DE5B40"/>
+    <circle cx="416" cy="711" r="12" fill="#25221F" stroke="none"/>
+    <path d="M283 665h48M507 659h23" fill="none" stroke="#FFFDF9"/>
+    <rect x="307" y="616" width="34" height="21" rx="4" fill="#F1C96A"/>
+  </g>
+  <!-- sorvete -->
+  <g class="traco">
+    <path d="M771 680h128l-64 111z" fill="#F1C96A"/>
+    <path d="M792 704l64 45M878 704l-50 45" fill="none"/>
+    <path d="M775 674c-21-39 4-79 43-81 13-45 76-50 96-11 42 5 53 58 23 83 5 37-45 55-67 29-25 30-72 18-73-18-8 5-16 5-22-2z" fill="#FFFDF9"/>
+    <path d="M818 593c-20 30 3 62 35 54 17 35 65 24 66-12" fill="none"/>
+    <circle cx="835" cy="625" r="29" fill="#DE5B40" stroke="none"/>
+    <path d="M792 673h139" fill="none"/>
+  </g>
+  <g fill="#DE5B40">
+    <circle cx="390" cy="327" r="8"/><circle cx="787" cy="328" r="8"/><circle cx="1136" cy="570" r="8"/>
+  </g>
+  <g fill="none" stroke="#285C4C" stroke-width="4" stroke-linecap="round">
+    <path d="M61 620v30M46 635h30M1128 293v30M1113 308h30"/>
+  </g>
+</svg>

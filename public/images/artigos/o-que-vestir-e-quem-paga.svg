@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="titulo-vestir-pagar">
+  <title id="titulo-vestir-pagar">Cabide com roupas neutras ao lado de duas pessoas dividindo uma mesa com xícaras e a conta.</title>
+  <defs>
+    <style>
+      .traco{stroke:#25221F;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .fino{stroke:#25221F;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="800" fill="#F8F5EF"/>
+  <path d="M0 0h526v126c-48 41-109 49-168 23-85-38-143 0-197 54C109 259 54 269 0 249z" fill="#F1C96A"/>
+  <path d="M1200 0v245c-64 15-116-10-140-62-26-57-75-70-131-48-65 25-121 1-148-46-16-28-17-58-8-89z" fill="#EEE8DE"/>
+  <path d="M43 703c117-46 234-31 336-4 140 36 261 6 388-10 149-20 276-3 390 57l-18 54H58z" fill="#EEE8DE"/>
+  <!-- divisão orgânica suave -->
+  <path d="M590 122c-35 100 35 157 4 247-27 80-28 172 9 277" fill="none" stroke="#D8CFC2" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 15"/>
+  <!-- arara e roupas -->
+  <g class="traco" fill="none">
+    <path d="M112 259v414M484 259v414M82 674h90M424 674h90M112 259h372"/>
+    <path d="M112 259c0-45 36-81 81-81M484 259c0-45-36-81-81-81" opacity=".18"/>
+  </g>
+  <g class="traco">
+    <!-- camiseta -->
+    <path d="M169 275c0-17 14-30 30-30 17 0 29 13 29 29" fill="none"/>
+    <path d="M198 274l-44 22-48 69 43 31 19-22v153h122V374l19 22 43-31-48-69-44-22c-8 22-51 22-62 0z" fill="#DE5B40"/>
+    <path d="M198 274c7 25 49 25 62 0M168 500h122" fill="none"/>
+    <!-- camisa -->
+    <path d="M303 294c0-17 13-30 29-30s29 13 29 30" fill="none"/>
+    <path d="M332 293l-39 20-33 58 35 26 15-18v148h123V379l15 18 35-26-33-58-39-20-14 24h-50z" fill="#285C4C"/>
+    <path d="M318 299l14 18-14 28 21 21 21-21-14-28 15-22M372 367v160M353 402h38v31h-38z" fill="none" stroke="#FFFDF9"/>
+    <!-- calça em cabide -->
+    <path d="M425 310c0-13 10-23 23-23s23 10 23 23" fill="none"/>
+    <path d="M410 327h86M425 327l-19 241h47l12-148 12 148h47l-19-241z" fill="#F1C96A"/>
+    <path d="M465 328v92M419 362h84" fill="none"/>
+  </g>
+  <g fill="none" stroke="#25221F" stroke-width="3" stroke-linecap="round">
+    <path d="M151 590h305M131 611h345" opacity=".18"/>
+  </g>
+  <!-- duas pessoas à mesa -->
+  <g class="traco">
+    <circle cx="732" cy="355" r="58" fill="#7E513B"/>
+    <path d="M677 354c-4-46 21-70 57-70 35 0 60 25 56 66-18-1-37-12-48-30-13 18-34 29-65 34z" fill="#25221F"/>
+    <path d="M713 399v38h42v-38" fill="#7E513B"/>
+    <path d="M655 547v-57c0-46 30-73 77-73s77 27 77 73v57z" fill="#FFFDF9"/>
+    <circle cx="1041" cy="355" r="58" fill="#DFAF89"/>
+    <path d="M984 350c-5-44 19-67 55-67 41 0 63 28 58 72l-9 32-6-57c-29 17-60 18-92 6l-3 48c-5-9-5-21-3-34z" fill="#25221F"/>
+    <path d="M1020 399v38h42v-38" fill="#DFAF89"/>
+    <path d="M964 547v-57c0-46 30-73 77-73s77 27 77 73v57z" fill="#DE5B40"/>
+  </g>
+  <g class="fino">
+    <path d="M711 356h7M750 356h7M724 376c7 5 14 5 21 0M1020 356h7M1059 356h7M1033 376c7 5 14 5 21 0"/>
+  </g>
+  <!-- mesa -->
+  <g class="traco">
+    <path d="M667 543h441l-25 54H692z" fill="#F1C96A"/>
+    <path d="M713 597l-24 105M1062 597l24 105M887 597v105" fill="none"/>
+  </g>
+  <!-- braços aproximando-se da conta -->
+  <g class="traco">
+    <path d="M679 462c32 4 66 21 99 51l54 18-11 34-75-17c-43-20-73-42-91-66z" fill="#FFFDF9"/>
+    <path d="M821 531l29-9c17-5 30 5 32 20l-60 23z" fill="#7E513B"/>
+    <path d="M1094 462c-32 4-66 21-99 51l-54 18 11 34 75-17c43-20 73-42 91-66z" fill="#DE5B40"/>
+    <path d="M952 531l-29-9c-17-5-30 5-32 20l60 23z" fill="#DFAF89"/>
+  </g>
+  <!-- xícaras -->
+  <g class="traco">
+    <path d="M692 492h55v29c0 15-12 26-28 26s-27-11-27-26z" fill="#285C4C"/>
+    <path d="M747 500h11c19 0 19 27 0 27h-11M682 551h76" fill="none"/>
+    <path d="M1026 492h55v29c0 15-12 26-28 26s-27-11-27-26z" fill="#FFFDF9"/>
+    <path d="M1081 500h11c19 0 19 27 0 27h-11M1016 551h76" fill="none"/>
+  </g>
+  <!-- conta e cartão -->
+  <g class="traco">
+    <path d="M828 405h116l10 139H818z" fill="#FFFDF9"/>
+    <path d="M846 434h81M846 458h58M846 489h81M846 514h42" fill="none"/>
+    <circle cx="916" cy="513" r="10" fill="#F1C96A"/>
+    <rect x="761" y="570" width="105" height="67" rx="10" fill="#285C4C" transform="rotate(-8 761 570)"/>
+    <path d="M779 591h69M782 610h30" fill="none" stroke="#FFFDF9" transform="rotate(-8 761 570)"/>
+  </g>
+  <g fill="none" stroke="#285C4C" stroke-width="4" stroke-linecap="round">
+    <path d="M560 263h60M560 287h60"/>
+  </g>
+  <circle cx="590" cy="222" r="10" fill="#DE5B40"/>
+</svg>

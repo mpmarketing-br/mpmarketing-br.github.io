@@ -1,0 +1,114 @@
+---
+import { legalInfo } from '../data/legal';
+interface Props {
+  source?: string;
+  buttonLabel?: string;
+  title?: string;
+  description?: string;
+  id?: string;
+}
+const {
+  source = 'newsletter',
+  buttonLabel = 'Quero receber',
+  title,
+  description = 'Uma ideia de encontro e uma dica de conversa. Toda semana, sem spam.',
+  id = `email-${source}`,
+} = Astro.props;
+const endpoint = import.meta.env.PUBLIC_NEWSLETTER_ENDPOINT?.trim() ?? '';
+---
+<div class="newsletter-inline" data-newsletter-wrap>
+  {title && <h3>{title}</h3>}
+  <p class="small muted">{description}</p>
+  <form data-newsletter-form data-source={source} data-endpoint={endpoint} data-policy-version={legalInfo.version} novalidate>
+    <div class="form-row">
+      <div style="flex: 1">
+        <label class="sr-only" for={id}>Seu melhor e-mail</label>
+        <input id={id} name="email" type="email" inputmode="email" autocomplete="email" placeholder="voce@exemplo.com" required aria-describedby={`${id}-note`} />
+      </div>
+      <button class="btn btn-coral" type="submit">{buttonLabel}</button>
+    </div>
+    <div class="honeypot" aria-hidden="true">
+      <label for={`${id}-website`}>Não preencha este campo</label>
+      <input id={`${id}-website`} name="website" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+    <label class="consent" for={`${id}-consent`}>
+      <input id={`${id}-consent`} name="consent" type="checkbox" required />
+      <span>Concordo em receber os conteúdos e posso cancelar quando quiser. Veja a <a href="/privacidade/">política de privacidade</a>.</span>
+    </label>
+    <p class="form-note" id={`${id}-note`}>Sem spam. Um e-mail por semana, no máximo.</p>
+    <div class="form-status" role="status" aria-live="polite" data-form-status></div>
+  </form>
+</div>
+
+<script>
+  const forms = document.querySelectorAll<HTMLFormElement>('[data-newsletter-form]');
+  forms.forEach((form) => {
+    const status = form.querySelector<HTMLElement>('[data-form-status]');
+    const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+    const startedAt = Date.now();
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!status || !button) return;
+      status.textContent = '';
+      status.dataset.state = '';
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      const data = new FormData(form);
+      if (data.get('website')) return;
+      if (Date.now() - startedAt < 1200) {
+        status.dataset.state = 'error';
+        status.textContent = 'Aguarde um instante e tente enviar novamente.';
+        return;
+      }
+
+      const endpoint = form.dataset.endpoint?.trim();
+      if (!endpoint) {
+        status.dataset.state = 'error';
+        status.textContent = 'O cadastro ainda não foi conectado ao provedor de e-mails. O roteiro gratuito continua disponível na página de download.';
+        return;
+      }
+
+      button.disabled = true;
+      button.setAttribute('aria-busy', 'true');
+      const originalLabel = button.textContent;
+      button.textContent = 'Enviando…';
+      const controller = new AbortController();
+      const timeout = window.setTimeout(() => controller.abort(), 12000);
+
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            email: String(data.get('email')).trim(),
+            source: form.dataset.source,
+            consent: true,
+            consentAt: new Date().toISOString(),
+            consentText: 'Concordo em receber os conteúdos e posso cancelar quando quiser.',
+            policyVersion: form.dataset.policyVersion,
+            policyUrl: new URL('/privacidade/', window.location.origin).toString(),
+          }),
+          signal: controller.signal,
+          credentials: 'omit',
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        status.dataset.state = 'success';
+        status.textContent = 'Pronto! Confira sua caixa de entrada para confirmar o cadastro.';
+        form.reset();
+        form.dispatchEvent(new CustomEvent('newsletter:success', { bubbles: true }));
+      } catch {
+        status.dataset.state = 'error';
+        status.textContent = 'Não foi possível concluir agora. Verifique sua conexão e tente de novo em instantes.';
+      } finally {
+        window.clearTimeout(timeout);
+        button.disabled = false;
+        button.removeAttribute('aria-busy');
+        button.textContent = originalLabel;
+      }
+    });
+  });
+</script>

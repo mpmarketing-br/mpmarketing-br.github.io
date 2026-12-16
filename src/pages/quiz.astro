@@ -1,0 +1,141 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import { quizQuestions, quizProfiles } from '../data/content';
+---
+<BaseLayout title="Que tipo de primeiro encontro combina com você? | Quiz" description="Responda cinco perguntas e descubra ideias de primeiro encontro que combinam com o seu estilo.">
+  <Header />
+  <main id="conteudo">
+    <section class="page-hero" style="border-bottom: 0; padding-bottom: 2rem"><div class="narrow center"><span class="eyebrow">Cinco perguntas · dois minutinhos</span><h1 style="font-size: clamp(3rem, 7vw, 5.5rem)">Que primeiro encontro tem a sua cara?</h1><p class="lead center">Não existe encontro perfeito. Existe aquele em que vocês dois conseguem ficar à vontade.</p></div></section>
+    <section class="section-sm" style="padding-top: 1rem">
+      <div class="container quiz-shell">
+        <div class="quiz-app" data-quiz-app>
+          <div data-quiz-start>
+            <img class="quiz-illustration" src="/images/quiz-encontro.svg" alt="Quatro caminhos de encontro: café, cultura, sabores e natureza" width="1000" height="800" fetchpriority="high" decoding="async" />
+            <h2 style="text-align: center; font-size: 2.7rem">Sem certo ou errado.<br />Só com a sua cara.</h2>
+            <p class="muted center">Pense no que deixaria você mais confortável, não na resposta que parece mais interessante. No final, você recebe um perfil e três ideias para chamar alguém.</p>
+            <div class="cluster" style="justify-content: center; margin-top: 2rem"><button class="btn btn-coral" type="button" data-start-quiz>Começar <span aria-hidden="true">→</span></button></div>
+            <noscript><p class="notice" style="margin-top: 1.5rem">O quiz precisa de JavaScript. Enquanto isso, você pode explorar as <a href="/cidades/">ideias por cidade</a>.</p></noscript>
+          </div>
+          <div data-quiz-question hidden>
+            <div class="quiz-progress"><div class="quiz-progress-track" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="5" aria-valuenow="1" data-progress><div class="quiz-progress-bar" data-progress-bar></div></div><span class="quiz-progress-text" data-progress-text>1 de 5</span></div>
+            <h2 class="quiz-app-question" data-question-text></h2>
+            <div class="quiz-answer-list" data-answers></div>
+          </div>
+          <div class="quiz-result" data-quiz-result hidden>
+            <span class="result-icon" aria-hidden="true" data-result-icon>♡</span>
+            <span class="eyebrow">Seu estilo de encontro</span>
+            <h2 data-result-title></h2>
+            <p class="lead center" data-result-description></p>
+            <ul class="result-suggestions" data-result-suggestions></ul>
+            <div class="result-actions"><a class="btn btn-coral" href="/cidades/" data-result-link>Ver lugares para mim</a><button class="btn btn-outline" type="button" data-restart>Refazer</button><button class="btn btn-outline" type="button" data-share>Compartilhar</button></div>
+            <p class="form-status" role="status" aria-live="polite" data-share-status></p>
+            <div class="quiz-email"><h3>Guarde seu resultado e receba novas ideias</h3><NewsletterForm source="quiz" buttonLabel="Receber ideias" description="Uma ideia de encontro e uma dica de conversa por semana." id="email-quiz" /></div>
+          </div>
+        </div>
+        <p class="small muted center" style="margin-top: 1rem">Suas respostas ficam no navegador e não são enviadas para nenhum servidor.</p>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
+<script id="quiz-data" type="application/json" set:html={JSON.stringify({ questions: quizQuestions, profiles: quizProfiles })}></script>
+<script>
+  import type { QuizProfileKey } from '../data/content';
+  type QuizData = {
+    questions: Array<{ question: string; options: Array<{ label: string; profile: QuizProfileKey }> }>;
+    profiles: Record<QuizProfileKey, { name: string; title: string; description: string; suggestions: string[]; cityLinks: string[] }>;
+  };
+  const dataElement = document.getElementById('quiz-data');
+  const startPanel = document.querySelector<HTMLElement>('[data-quiz-start]');
+  const questionPanel = document.querySelector<HTMLElement>('[data-quiz-question]');
+  const resultPanel = document.querySelector<HTMLElement>('[data-quiz-result]');
+  if (dataElement && startPanel && questionPanel && resultPanel) {
+    const data: QuizData = JSON.parse(dataElement.textContent ?? '{}');
+    const answersContainer = document.querySelector<HTMLElement>('[data-answers]')!;
+    const questionText = document.querySelector<HTMLElement>('[data-question-text]')!;
+    const progress = document.querySelector<HTMLElement>('[data-progress]')!;
+    const progressBar = document.querySelector<HTMLElement>('[data-progress-bar]')!;
+    const progressText = document.querySelector<HTMLElement>('[data-progress-text]')!;
+    let current = 0;
+    let answers: QuizProfileKey[] = [];
+
+    function showQuestion() {
+      const question = data.questions[current];
+      questionText.textContent = question.question;
+      progress.setAttribute('aria-valuenow', String(current + 1));
+      progressBar.style.width = `${((current + 1) / data.questions.length) * 100}%`;
+      progressText.textContent = `${current + 1} de ${data.questions.length}`;
+      answersContainer.replaceChildren();
+      question.options.forEach((option, index) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'quiz-answer';
+        const letter = document.createElement('span');
+        letter.className = 'answer-letter';
+        letter.textContent = String.fromCharCode(65 + index);
+        const label = document.createElement('span');
+        label.textContent = option.label;
+        button.append(letter, label);
+        button.addEventListener('click', () => {
+          answers[current] = option.profile;
+          current += 1;
+          if (current < data.questions.length) showQuestion();
+          else showResult();
+        });
+        answersContainer.append(button);
+      });
+      questionPanel!.hidden = false;
+      resultPanel!.hidden = true;
+      answersContainer.querySelector<HTMLButtonElement>('button')?.focus();
+    }
+
+    function showResult() {
+      const scores: Record<QuizProfileKey, number> = { leve: 0, cultural: 0, sabores: 0, natureza: 0 };
+      answers.forEach((answer) => { scores[answer] += 1; });
+      const highest = Math.max(...Object.values(scores));
+      const winner = [...answers].reverse().find((answer) => scores[answer] === highest) ?? 'leve';
+      const profile = data.profiles[winner];
+      document.querySelector<HTMLElement>('[data-result-title]')!.textContent = profile.title;
+      document.querySelector<HTMLElement>('[data-result-description]')!.textContent = profile.description;
+      const suggestions = document.querySelector<HTMLElement>('[data-result-suggestions]')!;
+      suggestions.replaceChildren();
+      profile.suggestions.forEach((suggestion) => {
+        const item = document.createElement('li');
+        item.textContent = suggestion;
+        suggestions.append(item);
+      });
+      const city = profile.cityLinks[0] ?? 'sao-paulo';
+      document.querySelector<HTMLAnchorElement>('[data-result-link]')!.href = `/cidades/${city}/`;
+      questionPanel!.hidden = true;
+      resultPanel!.hidden = false;
+      resultPanel!.setAttribute('tabindex', '-1');
+      resultPanel!.focus();
+    }
+
+    document.querySelector('[data-start-quiz]')?.addEventListener('click', () => {
+      startPanel.hidden = true;
+      current = 0;
+      answers = [];
+      showQuestion();
+    });
+    document.querySelector('[data-restart]')?.addEventListener('click', () => {
+      resultPanel.hidden = true;
+      current = 0;
+      answers = [];
+      showQuestion();
+    });
+    document.querySelector('[data-share]')?.addEventListener('click', async () => {
+      const status = document.querySelector<HTMLElement>('[data-share-status]')!;
+      const title = document.querySelector<HTMLElement>('[data-result-title]')?.textContent ?? 'Meu resultado no quiz';
+      try {
+        if (navigator.share) await navigator.share({ title, text: `${title} — descubra seu estilo de primeiro encontro.`, url: window.location.href });
+        else { await navigator.clipboard.writeText(window.location.href); status.textContent = 'Link copiado! Envie para quem quiser.'; status.dataset.state = 'success'; }
+      } catch (error) {
+        if (error instanceof Error && error.name !== 'AbortError') { status.textContent = 'Não foi possível compartilhar. Copie o endereço desta página.'; status.dataset.state = 'error'; }
+      }
+    });
+  }
+</script>

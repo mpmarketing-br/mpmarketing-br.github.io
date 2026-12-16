@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="titulo-depois">
+  <title id="titulo-depois">Uma mão segura um celular com uma mensagem e um coração, entre uma janela ensolarada e uma planta.</title>
+  <defs>
+    <style>
+      .traco{stroke:#25221F;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .fino{stroke:#25221F;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="800" fill="#F8F5EF"/>
+  <path d="M0 0h1200v74c-124 33-225 22-327-8-116-34-209-20-310 20-115 46-227 36-329 4C157 64 83 72 0 102z" fill="#EEE8DE"/>
+  <path d="M0 705c140-39 256-16 364 11 117 29 231 17 348-8 161-34 316-20 488 48v44H0z" fill="#EEE8DE"/>
+  <!-- janela -->
+  <g class="traco">
+    <rect x="83" y="119" width="324" height="431" rx="12" fill="#FFFDF9"/>
+    <rect x="108" y="144" width="274" height="356" fill="#DDE7DE"/>
+    <path d="M245 144v356M108 324h274" fill="none"/>
+    <path d="M66 550h358v35H66z" fill="#F1C96A"/>
+  </g>
+  <circle cx="174" cy="218" r="48" fill="#F1C96A"/>
+  <path d="M109 440c47-65 89-65 136-7 48-91 92-85 137 5v62H108z" fill="#285C4C"/>
+  <path d="M109 466c55-35 100-24 136 11 44-42 90-43 137-4v27H108z" fill="#397462"/>
+  <g fill="none" stroke="#FFFDF9" stroke-width="4" stroke-linecap="round">
+    <path d="M303 209c17-13 34-13 51 0M318 233c12-8 24-8 36 0"/>
+  </g>
+  <!-- planta -->
+  <g class="traco">
+    <path d="M949 575h174l-20 151c-2 17-16 29-33 29H1002c-17 0-31-12-33-29z" fill="#DE5B40"/>
+    <path d="M936 575h200" fill="none"/>
+    <path d="M1034 579V351M1034 466l-72-64M1034 504l76-71M1034 413l54-55" fill="none"/>
+    <path d="M1033 410c-54 4-88-22-102-78 54-4 88 22 102 78z" fill="#285C4C"/>
+    <path d="M1035 464c-56-3-88-34-95-92 56 3 88 34 95 92z" fill="#397462"/>
+    <path d="M1036 504c55-3 89-32 98-88-55 3-89 32-98 88z" fill="#285C4C"/>
+    <path d="M1035 413c7-50 37-78 90-85-7 50-37 78-90 85z" fill="#397462"/>
+    <path d="M1034 579c-41-12-60-43-56-91 41 12 60 43 56 91z" fill="#F1C96A"/>
+  </g>
+  <!-- mão atrás do aparelho -->
+  <g class="traco" fill="#B97855">
+    <path d="M499 800l-25-126c-10-49 4-99 39-134l90-91 176 18 91 114-36 219z"/>
+    <path d="M748 362c34-25 69-4 62 30l-20 104-55-13z"/>
+    <path d="M761 446c37-20 66 3 55 37l-23 83-57-14z"/>
+    <path d="M752 535c34-15 59 7 47 37l-26 70-56-19z"/>
+  </g>
+  <path d="M765 401l32 8M757 486l34 10M744 572l31 12" class="fino"/>
+  <!-- celular -->
+  <g class="traco">
+    <rect x="416" y="102" width="361" height="568" rx="49" fill="#25221F"/>
+    <rect x="433" y="119" width="327" height="534" rx="35" fill="#FFFDF9"/>
+    <path d="M549 143h96" fill="none"/>
+  </g>
+  <!-- conversa no celular -->
+  <g class="traco">
+    <path d="M474 191h205c17 0 30 13 30 30v82c0 17-13 30-30 30h-91l-39 34 8-34h-83c-17 0-30-13-30-30v-82c0-17 13-30 30-30z" fill="#EEE8DE"/>
+    <path d="M516 450h178c17 0 30 13 30 30v76c0 17-13 30-30 30h-37l8 34-46-34H516c-17 0-30-13-30-30v-76c0-17 13-30 30-30z" fill="#285C4C"/>
+  </g>
+  <path d="M480 232h153M480 261h107" class="fino"/>
+  <path d="M522 491h127M522 521h91" fill="none" stroke="#FFFDF9" stroke-width="5" stroke-linecap="round"/>
+  <path d="M688 474c-17-23-52-5-44 22 6 20 44 42 44 42s38-22 44-42c8-27-27-45-44-22z" fill="#DE5B40" stroke="#25221F" stroke-width="3" stroke-linejoin="round"/>
+  <!-- polegar sobre o celular -->
+  <g class="traco">
+    <path d="M495 800l-23-111c-11-54-3-98 26-133l32-40-74-40c-29-16-37-50-20-73 16-22 46-25 69-8l91 69c26 20 38 51 32 83l-23 117 42 136z" fill="#B97855"/>
+    <path d="M456 476c13 2 26 9 37 20M499 556c24 5 44 20 57 43" fill="none"/>
+  </g>
+  <!-- coração flutuante -->
+  <g class="traco">
+    <path d="M848 128h176c24 0 43 19 43 43v90c0 24-19 43-43 43h-66l-40 42 9-42h-79c-24 0-43-19-43-43v-90c0-24 19-43 43-43z" fill="#FFFDF9"/>
+  </g>
+  <path d="M935 169c-27-36-82-7-69 34 10 30 69 66 69 66s59-36 69-66c13-41-42-70-69-34z" fill="#DE5B40"/>
+  <g fill="none" stroke="#DE5B40" stroke-width="4" stroke-linecap="round">
+    <path d="M1100 370v32M1084 386h32M834 345v24M822 357h24"/>
+  </g>
+  <circle cx="1110" cy="332" r="8" fill="#F1C96A"/>
+</svg>

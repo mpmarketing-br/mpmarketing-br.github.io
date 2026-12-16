@@ -1,0 +1,67 @@
+---
+import LegalLayout from '../layouts/LegalLayout.astro';
+import { legalInfo } from '../data/legal';
+---
+<LegalLayout
+  title="Termos e Condições de Uso | Guia do Primeiro Encontro"
+  description="Regras de uso, responsabilidades e condições do conteúdo, da newsletter e dos materiais do Guia do Primeiro Encontro."
+  breadcrumb="Termos e Condições"
+  heading="Termos e Condições de Uso."
+>
+  <p slot="intro" class="article-intro legal-intro">Ao usar o guiadoprimeiroencontro.com, você concorda com estes Termos. A controladora do site é {legalInfo.controllerName}, CNPJ {legalInfo.cnpj}. Leia também a <a class="text-link" href="/privacidade/">Política de Privacidade</a>.</p>
+
+        <section class="article-section">
+          <h2>1. Sobre o serviço</h2>
+          <p>O Guia do Primeiro Encontro é um projeto editorial gratuito com sugestões de lugares, dicas de conversa, orientações de segurança, um quiz e materiais para download. O conteúdo é informativo e não constitui aconselhamento médico, psicológico, jurídico ou de segurança personalizado.</p>
+          <p>O conteúdo é destinado a pessoas com 18 anos ou mais. O site não oferece serviço de namoro, mediação de encontros, verificação de antecedentes ou comunicação entre usuários.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>2. Uso responsável</h2>
+          <p>Você se compromete a usar o site de forma lícita e respeitosa. Não é permitido tentar comprometer sua segurança ou disponibilidade, contornar proteções, coletar dados automatizadamente em excesso, enviar códigos maliciosos ou usar o conteúdo para assediar, discriminar ou enganar outras pessoas.</p>
+          <p>As decisões sobre encontros, deslocamentos e interações são de responsabilidade de cada pessoa. Você deve avaliar seu próprio conforto, respeitar consentimento e limites e interromper qualquer situação que pareça insegura.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>3. Sugestões e informações de terceiros</h2>
+          <p>Restaurantes, bares, parques e demais locais são mencionados como sugestões editoriais independentes. Não garantimos funcionamento, disponibilidade, reservas, qualidade, acessibilidade, segurança ou atualização de endereços e preços. Valores apresentados são estimativas por pessoa e podem mudar sem aviso.</p>
+          <p>Antes de sair, confirme as informações diretamente com o local. A menção a um estabelecimento não representa endosso, sociedade ou vínculo empregatício. Encontros devem ser planejados com critérios próprios de segurança, incluindo lugar público, aviso a uma pessoa de confiança e meio de retorno independente.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>4. Quiz e material gratuito</h2>
+          <p>O quiz oferece resultados recreativos e editoriais, sem finalidade psicológica, diagnóstica ou preditiva. As respostas são processadas no navegador e não são enviadas ao servidor nesta versão.</p>
+          <p>O “Roteiro do primeiro encontro” pode ser baixado, impresso e usado pessoalmente. Não é permitido revendê-lo, apresentá-lo como material de terceiros ou redistribuí-lo com alterações que sugiram endosso do projeto.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>5. Newsletter e cancelamento</h2>
+          <p>A newsletter ainda não está ativa nesta versão. Quando disponível, o cadastro será voluntário e exigirá um endereço de e-mail válido e consentimento. Os envios terão periodicidade semanal prevista, mas poderão ser alterados ou interrompidos. Você poderá revogar o consentimento e cancelar a inscrição a qualquer momento pelo link de descadastro ou pelo canal indicado na Política de Privacidade.</p>
+          <p>Você é responsável por fornecer informações corretas e não deve cadastrar o e-mail de outra pessoa sem autorização.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>6. Links, publicidade e afiliados</h2>
+          <p>O site pode conter links para páginas de terceiros. Não controlamos seu conteúdo, disponibilidade, políticas ou práticas de segurança. Acesso e eventuais transações ocorrem por sua conta e sob as condições do terceiro.</p>
+          <p>Se futuramente houver publicidade, cupons ou links de afiliado, a relação comercial será identificada no conteúdo. Uma eventual comissão não altera a necessidade de avaliar a oferta antes da compra.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>7. Propriedade intelectual</h2>
+          <p>Os textos, a organização editorial, a marca, os elementos visuais e as ilustrações autorais do projeto são protegidos pela legislação aplicável. Você pode compartilhar links e pequenos trechos com atribuição, mas não reproduzir integralmente o site ou explorar comercialmente seu conteúdo sem autorização.</p>
+          <p>As fotografias pertencem aos respectivos autores e são utilizadas conforme as licenças dos bancos de imagem. Autoria, origem e licenças estão na página de <a class="text-link" href="/creditos/">créditos</a>.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>8. Disponibilidade e responsabilidade</h2>
+          <p>Trabalhamos para manter o conteúdo correto e o site disponível, mas não garantimos operação ininterrupta ou ausência de erros. O site pode ser atualizado, suspenso ou descontinuado, total ou parcialmente, sem aviso prévio.</p>
+          <p>Na extensão permitida pela legislação brasileira, não respondemos por decisões tomadas exclusivamente com base no conteúdo, por serviços de terceiros ou por danos indiretos decorrentes do uso do site. Nada nestes Termos exclui direitos garantidos por lei.</p>
+        </section>
+
+        <section class="article-section">
+          <h2>9. Alterações, legislação e contato</h2>
+          <p>Estes Termos podem mudar para refletir novas funcionalidades ou exigências legais. A versão vigente ficará nesta página com a data de atualização. Mudanças relevantes poderão ser comunicadas por outros canais quando apropriado.</p>
+          <p>Aplicam-se as leis brasileiras. Eventuais controvérsias devem ser tratadas preferencialmente por contato direto, sem prejuízo dos foros e direitos assegurados pela legislação ao consumidor.</p>
+          <p>Dúvidas, correções e solicitações podem ser enviadas para <a class="text-link" href="mailto:oi@guiadoprimeiroencontro.com">oi@guiadoprimeiroencontro.com</a>. Para assuntos de dados pessoais, use <a class="text-link" href="mailto:privacidade@guiadoprimeiroencontro.com">privacidade@guiadoprimeiroencontro.com</a>.</p>
+        </section>
+</LegalLayout>

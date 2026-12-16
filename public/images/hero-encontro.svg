@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1000" viewBox="0 0 900 1000" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="titulo-hero">
+  <title id="titulo-hero">Duas pessoas conversando com tranquilidade em um café</title>
+  <defs>
+    <clipPath id="painel-hero">
+      <rect x="22" y="22" width="856" height="956" rx="70"/>
+    </clipPath>
+  </defs>
+  <rect width="900" height="1000" fill="#FFFDF9"/>
+  <g clip-path="url(#painel-hero)">
+    <rect x="22" y="22" width="856" height="956" fill="#F8F5EF"/>
+    <path d="M22 810C147 742 229 804 302 878C349 926 380 960 423 978H22Z" fill="#EEE8DE"/>
+    <path d="M707 22H878V251C831 249 785 223 759 181C730 135 721 78 707 22Z" fill="#F1C96A"/>
+    <circle cx="783" cy="123" r="24" fill="#DE5B40"/>
+    <path d="M72 262C102 226 127 216 158 219C142 248 112 269 72 262Z" fill="#285C4C"/>
+    <path d="M89 299C123 283 148 285 170 301C140 319 113 317 89 299Z" fill="#DE5B40"/>
+
+    <!-- Arco e paisagem da janela -->
+    <path d="M165 554V330C165 177 288 76 450 76C612 76 735 177 735 330V554Z" fill="#EEE8DE" stroke="#25221F" stroke-width="5"/>
+    <path d="M202 526V334C202 205 305 114 450 114C595 114 698 205 698 334V526Z" fill="#FFFDF9"/>
+    <circle cx="579" cy="236" r="52" fill="#F1C96A"/>
+    <path d="M202 442C267 398 316 410 359 438C410 471 450 463 500 419C550 375 621 384 698 433V526H202Z" fill="#D9E0D2"/>
+    <path d="M202 478C269 439 328 455 382 490C435 525 493 493 545 459C590 429 641 439 698 470V526H202Z" fill="#285C4C" opacity="0.18"/>
+    <path d="M450 114V526M202 346H698" fill="none" stroke="#285C4C" stroke-width="5"/>
+    <path d="M238 526V471H279V526M617 526V459H658V526" fill="#F8F5EF" stroke="#285C4C" stroke-width="4"/>
+    <path d="M426 258C426 233 457 226 470 248C483 226 514 233 514 258C514 283 470 307 470 307C470 307 426 283 426 258Z" fill="#DE5B40"/>
+    <path d="M171 554H729" stroke="#25221F" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Cadeiras -->
+    <path d="M113 575C113 550 133 530 158 530H247C272 530 292 550 292 575V751H113Z" fill="#F1C96A" stroke="#25221F" stroke-width="5"/>
+    <path d="M608 575C608 550 628 530 653 530H742C767 530 787 550 787 575V751H608Z" fill="#F1C96A" stroke="#25221F" stroke-width="5"/>
+    <path d="M137 748L119 895M266 748L285 895M634 748L615 895M763 748L781 895" fill="none" stroke="#25221F" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- Pernas e sapatos -->
+    <path d="M181 650C181 630 201 617 222 621L342 647C359 651 367 670 357 685L290 790L232 757L267 696L187 688Z" fill="#285C4C" stroke="#25221F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M233 751L289 782L253 879L194 865Z" fill="#285C4C" stroke="#25221F" stroke-width="5"/>
+    <path d="M190 851C217 849 239 857 258 875C266 883 260 899 249 899H170C158 899 153 884 162 876Z" fill="#25221F"/>
+    <path d="M719 650C719 630 699 617 678 621L558 647C541 651 533 670 543 685L610 790L668 757L633 696L713 688Z" fill="#DE5B40" stroke="#25221F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M667 751L611 782L647 879L706 865Z" fill="#DE5B40" stroke="#25221F" stroke-width="5"/>
+    <path d="M710 851C683 849 661 857 642 875C634 883 640 899 651 899H730C742 899 747 884 738 876Z" fill="#25221F"/>
+
+    <!-- Pessoa à esquerda -->
+    <path d="M245 438H296V493H245Z" fill="#8C5138"/>
+    <path d="M176 526C182 482 218 459 267 459C319 459 345 492 353 542L369 654H164Z" fill="#DE5B40" stroke="#25221F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M205 487C223 511 232 552 232 601" fill="none" stroke="#F8F5EF" stroke-width="5" stroke-linecap="round"/>
+    <path d="M295 493C329 506 345 538 358 567" fill="none" stroke="#DE5B40" stroke-width="42" stroke-linecap="round"/>
+    <path d="M356 565C370 586 386 594 411 594" fill="none" stroke="#8C5138" stroke-width="27" stroke-linecap="round"/>
+    <circle cx="413" cy="594" r="15" fill="#8C5138"/>
+    <path d="M263 330C230 337 208 366 210 402C212 440 238 463 277 463C311 463 334 441 337 407L354 398C362 393 359 383 350 380L336 375C326 343 299 323 263 330Z" fill="#8C5138" stroke="#25221F" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M213 392C194 363 212 330 237 324C238 298 275 290 291 309C316 296 345 318 338 344C350 353 348 369 336 379C318 367 305 350 300 333C278 355 248 365 213 360Z" fill="#25221F"/>
+    <circle cx="224" cy="397" r="13" fill="#8C5138" stroke="#25221F" stroke-width="4"/>
+    <circle cx="308" cy="386" r="5" fill="#25221F"/>
+    <path d="M304 419C314 428 325 428 334 418" fill="none" stroke="#25221F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M292 371C302 366 312 366 321 371" fill="none" stroke="#25221F" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Pessoa à direita -->
+    <path d="M604 438H655V493H604Z" fill="#D8A077"/>
+    <path d="M724 526C718 482 682 459 633 459C581 459 555 492 547 542L531 654H736Z" fill="#285C4C" stroke="#25221F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M695 487C677 511 668 552 668 601" fill="none" stroke="#F8F5EF" stroke-width="5" stroke-linecap="round"/>
+    <path d="M605 493C571 506 555 538 542 567" fill="none" stroke="#285C4C" stroke-width="42" stroke-linecap="round"/>
+    <path d="M544 565C530 586 514 594 489 594" fill="none" stroke="#D8A077" stroke-width="27" stroke-linecap="round"/>
+    <circle cx="487" cy="594" r="15" fill="#D8A077"/>
+    <path d="M637 330C670 337 692 366 690 402C688 440 662 463 623 463C589 463 566 441 563 407L546 398C538 393 541 383 550 380L564 375C574 343 601 323 637 330Z" fill="#D8A077" stroke="#25221F" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M688 390C704 358 685 327 660 321C651 296 614 294 600 312C571 305 550 332 562 356C552 367 555 379 565 386C581 370 591 352 597 333C620 353 650 361 687 355Z" fill="#25221F"/>
+    <path d="M618 307C633 291 657 295 664 314" fill="none" stroke="#25221F" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="676" cy="397" r="13" fill="#D8A077" stroke="#25221F" stroke-width="4"/>
+    <circle cx="592" cy="386" r="5" fill="#25221F"/>
+    <path d="M596 419C586 428 575 428 566 418" fill="none" stroke="#25221F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M608 371C598 366 588 366 579 371" fill="none" stroke="#25221F" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Mesa, xícaras e planta -->
+    <path d="M450 644V846" stroke="#25221F" stroke-width="16" stroke-linecap="round"/>
+    <path d="M373 866C400 843 500 843 527 866" fill="none" stroke="#25221F" stroke-width="16" stroke-linecap="round"/>
+    <rect x="293" y="607" width="314" height="54" rx="27" fill="#F1C96A" stroke="#25221F" stroke-width="5"/>
+    <path d="M340 562H397V594C397 610 384 620 368 620C352 620 340 610 340 594Z" fill="#FFFDF9" stroke="#25221F" stroke-width="4"/>
+    <path d="M397 573H407C425 573 425 599 407 599H397" fill="none" stroke="#25221F" stroke-width="4"/>
+    <path d="M353 549C344 538 357 531 350 519M378 549C369 538 382 531 375 519" fill="none" stroke="#DE5B40" stroke-width="4" stroke-linecap="round"/>
+    <path d="M503 562H560V594C560 610 548 620 532 620C516 620 503 610 503 594Z" fill="#FFFDF9" stroke="#25221F" stroke-width="4"/>
+    <path d="M503 573H493C475 573 475 599 493 599H503" fill="none" stroke="#25221F" stroke-width="4"/>
+    <path d="M519 549C510 538 523 531 516 519M543 549C534 538 547 531 540 519" fill="none" stroke="#285C4C" stroke-width="4" stroke-linecap="round"/>
+    <path d="M425 575H475L467 616H433Z" fill="#DE5B40" stroke="#25221F" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M450 578V517" stroke="#285C4C" stroke-width="5" stroke-linecap="round"/>
+    <path d="M450 545C424 543 411 529 413 508C435 506 450 519 450 545Z" fill="#285C4C"/>
+    <path d="M450 534C473 532 487 518 486 497C464 496 450 510 450 534Z" fill="#285C4C"/>
+    <path d="M450 563C470 562 482 551 483 535C464 533 451 544 450 563Z" fill="#285C4C"/>
+
+    <!-- Detalhes do piso -->
+    <path d="M74 918H826" stroke="#25221F" stroke-width="5" stroke-linecap="round"/>
+    <path d="M97 938H250M650 938H803" stroke="#DE5B40" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="96" cy="694" r="12" fill="#DE5B40"/>
+    <circle cx="810" cy="682" r="12" fill="#285C4C"/>
+  </g>
+  <rect x="22" y="22" width="856" height="956" rx="70" fill="none" stroke="#25221F" stroke-width="5"/>
+</svg>
