@@ -8,6 +8,6 @@ export const legalInfo = {
   contact: 'oi@guiadoprimeiroencontro.com',
   privacyContact: 'privacidade@guiadoprimeiroencontro.com',
   dpo: 'Equipe de Privacidade da Loja da Cidade LTDA',
-  hostingProvider: 'GitHub Pages (GitHub, Inc.)',
-  hostingPrivacy: 'https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement',
+  hostingProvider: 'DigitalOcean App Platform (DigitalOcean, LLC)',
+  hostingPrivacy: 'https://www.digitalocean.com/legal/privacy-policy',
 };
