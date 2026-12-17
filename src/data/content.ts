@@ -100,7 +100,7 @@ export const cities: CityGuide[] = [
         description:
           'O ambiente animado e o menu centrado na cozinha brasileira dão assunto sem exigir um jantar formal. É uma boa escolha para dividir preparações e descobrir os gostos um do outro.',
         price: 'Moderado',
-        priceDetail: 'R$ 90–150 por pessoa',
+        priceDetail: 'R$ 90 a150 por pessoa',
         duration: '1h30 a 2h30',
         bestTime: 'Almoço ou começo da noite',
         tip: 'Consulte a política de reservas e filas e chegue a um ponto público próximo antes do horário combinado.',
@@ -114,7 +114,7 @@ export const cities: CityGuide[] = [
         description:
           'A proposta contemporânea e o serviço cuidadoso combinam com uma ocasião planejada com calma. O ritmo mais pausado favorece conversa longa e atenção ao menu.',
         price: 'Especial',
-        priceDetail: 'R$ 220–350 por pessoa',
+        priceDetail: 'R$ 220 a350 por pessoa',
         duration: '2h a 3h',
         bestTime: 'Jantar durante a semana',
         tip: 'Combine expectativas de orçamento antes e verifique reserva, dress code e opções para restrições alimentares.',
@@ -128,7 +128,7 @@ export const cities: CityGuide[] = [
         description:
           'Os coquetéis e o balcão criam um cenário descontraído para quem quer conversar sem compromisso de uma refeição completa. Há como experimentar diferentes sabores e observar as preferências de cada um.',
         price: 'Moderado',
-        priceDetail: 'R$ 55–100 por pessoa',
+        priceDetail: 'R$ 55 a100 por pessoa',
         duration: '1h a 2h',
         bestTime: 'Início da noite',
         tip: 'Escolha uma mesa em área menos ruidosa e confirme as opções sem álcool se isso deixar o encontro mais confortável.',
@@ -142,7 +142,7 @@ export const cities: CityGuide[] = [
         description:
           'No térreo do Edifício Copan, o bar mistura petiscos, drinques e arquitetura paulistana em uma conversa só. O movimento do centro no fim da tarde deixa o encontro informal e com bastante estímulo visual.',
         price: 'Moderado',
-        priceDetail: 'R$ 55–100 por pessoa',
+        priceDetail: 'R$ 55 a100 por pessoa',
         duration: '1h30 a 2h',
         bestTime: 'Fim de tarde',
         tip: 'Planeje o deslocamento enquanto a região ainda está movimentada e combine com antecedência a forma de voltar.',
@@ -156,7 +156,7 @@ export const cities: CityGuide[] = [
         description:
           'Uma caminhada pelas áreas arborizadas permite conversar sem a pressão de sustentar contato visual o tempo inteiro. Bancos, quiosques e espaços culturais ajudam a adaptar o passeio à energia do momento.',
         price: 'Econômico',
-        priceDetail: 'R$ 0–30 por pessoa',
+        priceDetail: 'R$ 0 a30 por pessoa',
         duration: '1h a 2h',
         bestTime: 'Manhã ou fim de tarde',
         tip: 'Marque um portão específico, use calçado confortável e leve água sem depender de comprar algo no parque.',
@@ -170,7 +170,7 @@ export const cities: CityGuide[] = [
         description:
           'As obras do MASP funcionam como gatilhos naturais de conversa, inclusive para quem não entende muito de arte. O acervo pode ser percorrido no próprio ritmo e seguido por um café na região da Paulista.',
         price: 'Econômico',
-        priceDetail: 'R$ 0–75 por pessoa',
+        priceDetail: 'R$ 0 a75 por pessoa',
         duration: '1h30 a 2h30',
         bestTime: 'Tarde',
         tip: 'Confira ingressos, gratuidades e horários antes e escolha uma galeria para começar sem tentar ver tudo.',
@@ -202,7 +202,7 @@ export const cities: CityGuide[] = [
         description:
           'O restaurante reúne cozinha brasileira e uma atmosfera ligada à paisagem de Santa Teresa. É indicado para um encontro especial, com tempo para apreciar a refeição e conversar sem pressa.',
         price: 'Especial',
-        priceDetail: 'R$ 150–250 por pessoa',
+        priceDetail: 'R$ 150 a250 por pessoa',
         duration: '2h a 3h',
         bestTime: 'Fim de tarde ou almoço',
         tip: 'Reserve com antecedência e organize a ida e a volta de carro ou transporte por aplicativo, especialmente após escurecer.',
@@ -216,7 +216,7 @@ export const cities: CityGuide[] = [
         description:
           'Os pratos generosos e o clima de bar tradicional tornam a refeição pouco cerimoniosa. Dividir porções facilita a interação e evita que o encontro pareça uma entrevista à mesa.',
         price: 'Moderado',
-        priceDetail: 'R$ 50–90 por pessoa',
+        priceDetail: 'R$ 50 a90 por pessoa',
         duration: '1h30 a 2h',
         bestTime: 'Almoço de fim de semana',
         tip: 'Considere chegar cedo para reduzir espera e aproveite para passear pelas ruas mais movimentadas antes de anoitecer.',
@@ -230,7 +230,7 @@ export const cities: CityGuide[] = [
         description:
           'O bar oferece uma parada simples para petiscar e conversar antes de uma volta pela Urca. A combinação de balcão, rua e paisagem cria um encontro flexível, sem obrigação de permanecer por horas.',
         price: 'Econômico',
-        priceDetail: 'R$ 35–70 por pessoa',
+        priceDetail: 'R$ 35 a70 por pessoa',
         duration: '1h a 1h30',
         bestTime: 'Fim de tarde ainda claro',
         tip: 'Combine um ponto específico no bar e mantenha seus pertences por perto nas áreas movimentadas.',
@@ -244,7 +244,7 @@ export const cities: CityGuide[] = [
         description:
           'Conhecido também como Bar do Gomes, o espaço preserva o espírito de boteco de bairro. Mesas próximas e petiscos clássicos favorecem uma conversa animada, sem exigir programação elaborada.',
         price: 'Econômico',
-        priceDetail: 'R$ 35–70 por pessoa',
+        priceDetail: 'R$ 35 a70 por pessoa',
         duration: '1h a 2h',
         bestTime: 'Final da tarde',
         tip: 'Vá com tempo para localizar o endereço e escolha uma mesa interna se o movimento da rua estiver intenso.',
@@ -258,7 +258,7 @@ export const cities: CityGuide[] = [
         description:
           'Jardins, arquitetura e áreas sombreadas oferecem diferentes cenários para uma caminhada curta. O encontro pode continuar em um café ou terminar ali com facilidade, conforme a vontade dos dois.',
         price: 'Econômico',
-        priceDetail: 'R$ 0–45 por pessoa',
+        priceDetail: 'R$ 0 a45 por pessoa',
         duration: '1h a 2h',
         bestTime: 'Manhã',
         tip: 'Encontre-se na entrada principal durante o horário de funcionamento e não dependa de trilhas ou áreas isoladas.',
@@ -272,7 +272,7 @@ export const cities: CityGuide[] = [
         description:
           'As exposições do MAR dão assunto imediato e permitem alternar momentos de conversa e observação. A visita combina com um encontro de tarde e pode ser ajustada ao interesse de cada pessoa.',
         price: 'Econômico',
-        priceDetail: 'R$ 0–50 por pessoa',
+        priceDetail: 'R$ 0 a50 por pessoa',
         duration: '1h30 a 2h',
         bestTime: 'Tarde, em dia de maior movimento',
         tip: 'Verifique exposições, ingressos e acesso antes e prefira deslocamentos por vias movimentadas enquanto estiver claro.',
@@ -304,7 +304,7 @@ export const cities: CityGuide[] = [
         description:
           'A comida mineira e o ambiente rústico criam um clima acolhedor para dividir pratos e histórias. O formato informal ajuda quem prefere que a refeição seja parte da experiência, não um compromisso rígido.',
         price: 'Moderado',
-        priceDetail: 'R$ 65–110 por pessoa',
+        priceDetail: 'R$ 65 a110 por pessoa',
         duration: '1h30 a 2h30',
         bestTime: 'Almoço',
         tip: 'Pergunte sobre porções antes de pedir e combine o deslocamento, pois a localização pode exigir um trajeto mais longo.',
@@ -318,7 +318,7 @@ export const cities: CityGuide[] = [
         description:
           'O menu autoral e o ambiente cuidadoso fazem do jantar um programa para saborear com atenção. A experiência funciona melhor quando os dois têm interesse em cozinha contemporânea e disponibilidade para uma noite longa.',
         price: 'Especial',
-        priceDetail: 'R$ 160–280 por pessoa',
+        priceDetail: 'R$ 160 a280 por pessoa',
         duration: '2h a 3h',
         bestTime: 'Jantar',
         tip: 'Converse antes sobre preço e restrições alimentares para que a escolha especial seja confortável para ambos.',
@@ -332,7 +332,7 @@ export const cities: CityGuide[] = [
         description:
           'O clima de bar tradicional deixa espaço para uma conversa despretensiosa acompanhada de petiscos. É uma alternativa para quem quer experimentar o cotidiano de BH sem transformar o encontro em uma grande produção.',
         price: 'Econômico',
-        priceDetail: 'R$ 35–70 por pessoa',
+        priceDetail: 'R$ 35 a70 por pessoa',
         duration: '1h a 2h',
         bestTime: 'Fim de tarde',
         tip: 'Chegue cedo se quiser escolher uma mesa mais tranquila e confirme se o volume do ambiente combina com vocês.',
@@ -346,7 +346,7 @@ export const cities: CityGuide[] = [
         description:
           'Café, livros e drinques oferecem diferentes maneiras de conduzir o encontro ao longo do dia. O repertório cultural do espaço facilita puxar assunto e trocar referências sem forçar intimidade.',
         price: 'Moderado',
-        priceDetail: 'R$ 40–80 por pessoa',
+        priceDetail: 'R$ 40 a80 por pessoa',
         duration: '1h a 2h',
         bestTime: 'Fim de tarde',
         tip: 'Escolha uma mesa afastada das áreas mais barulhentas e verifique se haverá programação com música ao vivo.',
@@ -360,7 +360,7 @@ export const cities: CityGuide[] = [
         description:
           'As alamedas arborizadas permitem uma caminhada tranquila com pausas para sentar e conversar. Por estar no Centro, o passeio combina bem com um café antes ou depois, mantendo o orçamento flexível.',
         price: 'Econômico',
-        priceDetail: 'R$ 0–25 por pessoa',
+        priceDetail: 'R$ 0 a25 por pessoa',
         duration: '1h a 1h30',
         bestTime: 'Manhã ou tarde',
         tip: 'Marque um portão e um horário enquanto o parque estiver aberto e prefira os caminhos mais frequentados.',
@@ -374,7 +374,7 @@ export const cities: CityGuide[] = [
         description:
           'Museus e centros culturais ao redor da praça permitem escolher uma exposição sem montar um itinerário cansativo. A caminhada entre os espaços cria pausas naturais para comentar o que cada um achou interessante.',
         price: 'Econômico',
-        priceDetail: 'R$ 0–60 por pessoa',
+        priceDetail: 'R$ 0 a60 por pessoa',
         duration: '2h a 3h',
         bestTime: 'Tarde',
         tip: 'Escolha apenas uma atração como programa principal e confira dias de abertura, gratuidade e necessidade de agendamento.',
@@ -406,7 +406,7 @@ export const cities: CityGuide[] = [
         description:
           'A cozinha contemporânea e o ambiente sofisticado sem excesso de formalidade favorecem um encontro especial. A refeição pode ser o centro da noite, com escolhas feitas em conjunto e tempo para conversar.',
         price: 'Especial',
-        priceDetail: 'R$ 180–300 por pessoa',
+        priceDetail: 'R$ 180 a300 por pessoa',
         duration: '2h a 3h',
         bestTime: 'Jantar',
         tip: 'Faça reserva e alinhe orçamento e formato do menu antes, especialmente se houver restrições alimentares.',
@@ -420,7 +420,7 @@ export const cities: CityGuide[] = [
         description:
           'Massas e pratos italianos oferecem escolhas familiares para quem prefere concentrar-se na conversa. O ambiente de trattoria combina com uma refeição tranquila e um encontro de duração previsível.',
         price: 'Moderado',
-        priceDetail: 'R$ 70–120 por pessoa',
+        priceDetail: 'R$ 70 a120 por pessoa',
         duration: '1h30 a 2h',
         bestTime: 'Almoço ou jantar',
         tip: 'Consulte reservas nos horários mais procurados e veja o menu com antecedência para evitar decisões apressadas.',
@@ -434,7 +434,7 @@ export const cities: CityGuide[] = [
         description:
           'O bar tradicional reúne chope e petiscos em um ambiente informal, adequado a um primeiro encontro sem cerimônia. A localização no setor histórico permite combinar o programa com uma caminhada diurna nas proximidades.',
         price: 'Moderado',
-        priceDetail: 'R$ 45–85 por pessoa',
+        priceDetail: 'R$ 45 a85 por pessoa',
         duration: '1h a 2h',
         bestTime: 'Fim de tarde',
         tip: 'Considere chegar antes do horário de pico e planeje a volta enquanto a região ainda tem movimento.',
@@ -448,7 +448,7 @@ export const cities: CityGuide[] = [
         description:
           'A proposta de pub oferece drinques e comida em um cenário acolhedor para conversar. O encontro pode ficar só no primeiro drink ou avançar para petiscos, sem parecer que alguém precisa mudar de plano.',
         price: 'Moderado',
-        priceDetail: 'R$ 45–85 por pessoa',
+        priceDetail: 'R$ 45 a85 por pessoa',
         duration: '1h a 2h',
         bestTime: 'Início da noite',
         tip: 'Pergunte pela mesa mais silenciosa disponível e mantenha a possibilidade de pedir opções não alcoólicas.',
@@ -462,7 +462,7 @@ export const cities: CityGuide[] = [
         description:
           'Os jardins e a estufa criam um percurso visualmente interessante para conversar caminhando. O programa é curto o bastante para um primeiro encontro e pode ganhar um café depois se houver vontade dos dois.',
         price: 'Econômico',
-        priceDetail: 'R$ 0–30 por pessoa',
+        priceDetail: 'R$ 0 a30 por pessoa',
         duration: '1h a 1h30',
         bestTime: 'Manhã ou fim de tarde',
         tip: 'Leve uma camada extra de roupa e marque a entrada principal para evitar que cada um espere em um ponto diferente.',
@@ -476,7 +476,7 @@ export const cities: CityGuide[] = [
         description:
           'As exposições e a arquitetura do MON oferecem assunto mesmo antes de começar a visita. Percorrer as galerias lado a lado deixa a conversa surgir com naturalidade e reduz a sensação de interrogatório.',
         price: 'Econômico',
-        priceDetail: 'R$ 0–60 por pessoa',
+        priceDetail: 'R$ 0 a60 por pessoa',
         duration: '1h30 a 2h30',
         bestTime: 'Tarde',
         tip: 'Confira ingressos e exposições abertas e escolha uma ala inicial para não transformar o encontro em maratona.',
@@ -497,7 +497,7 @@ export const articles: Article[] = [
     readTime: '8 min',
     publishedAt: '2026-12-16',
     intro:
-      'Uma boa conversa não depende de frases perfeitas nem de um repertório impressionante. Ela nasce quando duas pessoas conseguem alternar curiosidade, atenção e espaço para falar — sem transformar interesse em interrogatório ou desempenho.',
+      'Uma boa conversa não depende de frases perfeitas nem de um repertório impressionante. Ela nasce quando duas pessoas conseguem alternar curiosidade, atenção e espaço para falar, sem transformar interesse em interrogatório ou desempenho.',
     sections: [
       {
         heading: 'Comece pelo que vocês já compartilham',

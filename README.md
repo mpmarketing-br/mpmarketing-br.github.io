@@ -33,7 +33,7 @@ npm run build
 npm run preview
 ```
 
-A publicação fica em `dist/`. A produção usa DigitalOcean App Platform, com o repositório GitHub apenas como código-fonte. O domínio `guiadoprimeiroencontro.com` usa Cloudflare para DNS e GoDaddy como registradora. O workflow do GitHub Pages permanece disponível apenas como prévia técnica, não como destino de produção.
+A publicação fica em `dist/`. A produção usa um droplet DigitalOcean, com o repositório GitHub como código-fonte. O domínio `guiadoprimeiroencontro.com` usa Cloudflare para DNS e GoDaddy como registradora. O workflow do GitHub Pages permanece disponível apenas como prévia técnica, não como destino de produção.
 
 ## Ativar a newsletter
 
@@ -69,7 +69,7 @@ Os preços são estimativas editoriais. Revise locais, endereços, horários, va
 
 ## Dados legais e publicação
 
-`src/data/legal.ts` reúne os dados do controlador e da hospedagem exibidos nas páginas legais. A controladora informada e autorizada para esta versão é Loja da Cidade LTDA, CNPJ 39.930.872/0001-94. A hospedagem de produção é a DigitalOcean App Platform. `legalPreview` está desativado; os avisos de homologação não aparecem e as páginas legais podem ser indexadas. A newsletter permanece inativa até que um provedor real, seus processos de consentimento, descadastro e retenção sejam configurados.
+`src/data/legal.ts` reúne os dados do controlador e da hospedagem exibidos nas páginas legais. A controladora informada e autorizada para esta versão é Loja da Cidade LTDA, CNPJ 39.930.872/0001-94. A hospedagem de produção é um droplet DigitalOcean. `legalPreview` está desativado; os avisos de homologação não aparecem e as páginas legais podem ser indexadas. A newsletter permanece inativa até que um provedor real, seus processos de consentimento, descadastro e retenção sejam configurados.
 
 ## Estrutura
 
